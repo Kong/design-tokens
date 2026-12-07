@@ -2925,10 +2925,6 @@
     "$description": "Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus.",
     "$value": ""
   },
-  "kui-spec-renderer-border-radius-small": {
-    "$description": "Spec renderer border radius for controls: navigation items, pickers, value chips, method and label badges.",
-    "$value": ""
-  },
   "kui-spec-renderer-color-background": {
     "$description": "Spec renderer background color for surfaces: panel bodies, previous/next links, select menus.",
     "$value": ""
@@ -2937,8 +2933,8 @@
     "$description": "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
     "$value": ""
   },
-  "kui-spec-renderer-color-background-primary": {
-    "$description": "Spec renderer accent tint background color for selected and hovered items.",
+  "kui-spec-renderer-color-background-primary-hover": {
+    "$description": "Spec renderer accent tint background color for selected, hovered and highlighted items, and value chips.",
     "$value": ""
   },
   "kui-spec-renderer-color-border": {
@@ -2957,42 +2953,6 @@
     "$description": "Spec renderer accent text color: selected items, property names, links.",
     "$value": ""
   },
-  "kui-spec-renderer-document-navigation-border-radius": {
-    "$description": "Spec renderer previous/next link border radius.",
-    "$value": ""
-  },
-  "kui-spec-renderer-document-navigation-color-background": {
-    "$description": "Spec renderer previous/next link background color.",
-    "$value": ""
-  },
-  "kui-spec-renderer-document-navigation-color-background-hover": {
-    "$description": "Spec renderer previous/next link background color on hover.",
-    "$value": ""
-  },
-  "kui-spec-renderer-document-navigation-color-border": {
-    "$description": "Spec renderer previous/next link border color.",
-    "$value": ""
-  },
-  "kui-spec-renderer-document-navigation-color-text": {
-    "$description": "Spec renderer previous/next link text color.",
-    "$value": ""
-  },
-  "kui-spec-renderer-document-navigation-color-text-hover": {
-    "$description": "Spec renderer previous/next link text color on hover.",
-    "$value": ""
-  },
-  "kui-spec-renderer-endpoint-color-background": {
-    "$description": "Spec renderer endpoint bar background color.",
-    "$value": ""
-  },
-  "kui-spec-renderer-endpoint-color-text": {
-    "$description": "Spec renderer endpoint bar server URL text color.",
-    "$value": ""
-  },
-  "kui-spec-renderer-endpoint-path-color-text": {
-    "$description": "Spec renderer endpoint bar path text color.",
-    "$value": ""
-  },
   "kui-spec-renderer-font-family-code": {
     "$description": "Spec renderer monospace font family.",
     "$value": ""
@@ -3001,11 +2961,15 @@
     "$description": "Spec renderer page and section title font family.",
     "$value": ""
   },
-  "kui-spec-renderer-markdown-code-color-background": {
+  "kui-spec-renderer-font-family-text": {
+    "$description": "Spec renderer default text font family.",
+    "$value": ""
+  },
+  "kui-spec-renderer-inline-code-color-background": {
     "$description": "Spec renderer inline code background color in markdown content.",
     "$value": ""
   },
-  "kui-spec-renderer-markdown-code-color-text": {
+  "kui-spec-renderer-inline-code-color-text": {
     "$description": "Spec renderer inline code text color in markdown content.",
     "$value": ""
   },
@@ -3017,16 +2981,52 @@
     "$description": "Spec renderer HTTP method badge font weight.",
     "$value": ""
   },
-  "kui-spec-renderer-page-header-title-font-size": {
+  "kui-spec-renderer-operation-color-background": {
+    "$description": "Spec renderer operation bar background color.",
+    "$value": ""
+  },
+  "kui-spec-renderer-operation-color-text": {
+    "$description": "Spec renderer operation bar server URL text color.",
+    "$value": ""
+  },
+  "kui-spec-renderer-operation-path-color-text": {
+    "$description": "Spec renderer operation bar path text color.",
+    "$value": ""
+  },
+  "kui-spec-renderer-page-title-font-size": {
     "$description": "Spec renderer page title font size.",
     "$value": ""
   },
-  "kui-spec-renderer-page-header-title-font-weight": {
+  "kui-spec-renderer-page-title-font-weight": {
     "$description": "Spec renderer page title font weight.",
     "$value": ""
   },
-  "kui-spec-renderer-page-header-title-line-height": {
+  "kui-spec-renderer-page-title-line-height": {
     "$description": "Spec renderer page title line height.",
+    "$value": ""
+  },
+  "kui-spec-renderer-pager-border-radius": {
+    "$description": "Spec renderer previous/next link border radius.",
+    "$value": ""
+  },
+  "kui-spec-renderer-pager-color-background": {
+    "$description": "Spec renderer previous/next link background color.",
+    "$value": ""
+  },
+  "kui-spec-renderer-pager-color-background-hover": {
+    "$description": "Spec renderer previous/next link background color on hover.",
+    "$value": ""
+  },
+  "kui-spec-renderer-pager-color-border": {
+    "$description": "Spec renderer previous/next link border color.",
+    "$value": ""
+  },
+  "kui-spec-renderer-pager-color-text": {
+    "$description": "Spec renderer previous/next link text color.",
+    "$value": ""
+  },
+  "kui-spec-renderer-pager-color-text-hover": {
+    "$description": "Spec renderer previous/next link text color on hover.",
     "$value": ""
   },
   "kui-spec-renderer-panel-border-radius": {

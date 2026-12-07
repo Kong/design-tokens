@@ -4,11 +4,7 @@
     "border": {
       "radius": {
         "_": {
-          "$description": "Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus.",
-          "$value": ""
-        },
-        "small": {
-          "$description": "Spec renderer border radius for controls: navigation items, pickers, value chips, method and label badges.",
+          "$description": "Spec renderer border radius for containers: panels, boxed sections, operation bar, previous/next links and select menus.",
           "$value": ""
         }
       }
@@ -20,12 +16,14 @@
           "$value": ""
         },
         "neutral": {
-          "$description": "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
+          "$description": "Spec renderer background color for tinted areas: navigation, panel headers, insets, operation bar, code blocks.",
           "$value": ""
         },
         "primary": {
-          "$description": "Spec renderer accent tint background color for selected and hovered items.",
-          "$value": ""
+          "hover": {
+            "$description": "Spec renderer accent tint background color for selected, hovered and highlighted items, and value chips.",
+            "$value": ""
+          }
         }
       },
       "border": {
@@ -47,7 +45,85 @@
         }
       }
     },
-    "document_navigation": {
+    "font": {
+      "family": {
+        "code": {
+          "$description": "Spec renderer monospace font family.",
+          "$value": ""
+        },
+        "heading": {
+          "$description": "Spec renderer page and section title font family.",
+          "$value": ""
+        },
+        "text": {
+          "$description": "Spec renderer default text font family.",
+          "$value": ""
+        }
+      }
+    },
+    "inline_code": {
+      "color": {
+        "background": {
+          "$description": "Spec renderer inline code background color in markdown content.",
+          "$value": ""
+        },
+        "text": {
+          "$description": "Spec renderer inline code text color in markdown content.",
+          "$value": ""
+        }
+      }
+    },
+    "method_badge": {
+      "border": {
+        "radius": {
+          "$description": "Spec renderer HTTP method badge border radius.",
+          "$value": ""
+        }
+      },
+      "font": {
+        "weight": {
+          "$description": "Spec renderer HTTP method badge font weight.",
+          "$value": ""
+        }
+      }
+    },
+    "operation": {
+      "color": {
+        "background": {
+          "$description": "Spec renderer operation bar background color.",
+          "$value": ""
+        },
+        "text": {
+          "$description": "Spec renderer operation bar server URL text color.",
+          "$value": ""
+        }
+      },
+      "path": {
+        "color": {
+          "text": {
+            "$description": "Spec renderer operation bar path text color.",
+            "$value": ""
+          }
+        }
+      }
+    },
+    "page_title": {
+      "font": {
+        "size": {
+          "$description": "Spec renderer page title font size.",
+          "$value": ""
+        },
+        "weight": {
+          "$description": "Spec renderer page title font weight.",
+          "$value": ""
+        }
+      },
+      "line_height": {
+        "$description": "Spec renderer page title line height.",
+        "$value": ""
+      }
+    },
+    "pager": {
       "border": {
         "radius": {
           "$description": "Spec renderer previous/next link border radius.",
@@ -78,82 +154,6 @@
             "$description": "Spec renderer previous/next link text color on hover.",
             "$value": ""
           }
-        }
-      }
-    },
-    "endpoint": {
-      "color": {
-        "background": {
-          "$description": "Spec renderer endpoint bar background color.",
-          "$value": ""
-        },
-        "text": {
-          "$description": "Spec renderer endpoint bar server URL text color.",
-          "$value": ""
-        }
-      },
-      "path": {
-        "color": {
-          "text": {
-            "$description": "Spec renderer endpoint bar path text color.",
-            "$value": ""
-          }
-        }
-      }
-    },
-    "font": {
-      "family": {
-        "code": {
-          "$description": "Spec renderer monospace font family.",
-          "$value": ""
-        },
-        "heading": {
-          "$description": "Spec renderer page and section title font family.",
-          "$value": ""
-        }
-      }
-    },
-    "markdown_code": {
-      "color": {
-        "background": {
-          "$description": "Spec renderer inline code background color in markdown content.",
-          "$value": ""
-        },
-        "text": {
-          "$description": "Spec renderer inline code text color in markdown content.",
-          "$value": ""
-        }
-      }
-    },
-    "method_badge": {
-      "border": {
-        "radius": {
-          "$description": "Spec renderer HTTP method badge border radius.",
-          "$value": ""
-        }
-      },
-      "font": {
-        "weight": {
-          "$description": "Spec renderer HTTP method badge font weight.",
-          "$value": ""
-        }
-      }
-    },
-    "page_header": {
-      "title": {
-        "font": {
-          "size": {
-            "$description": "Spec renderer page title font size.",
-            "$value": ""
-          },
-          "weight": {
-            "$description": "Spec renderer page title font weight.",
-            "$value": ""
-          }
-        },
-        "line_height": {
-          "$description": "Spec renderer page title line height.",
-          "$value": ""
         }
       }
     },
