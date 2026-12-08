@@ -237,22 +237,6 @@
         }
       }
     },
-    "select": {
-      "border": {
-        "radius": {
-          "$description": "Spec renderer select trigger border radius.",
-          "$value": ""
-        }
-      },
-      "color": {
-        "text": {
-          "hover": {
-            "$description": "Spec renderer select trigger text color on hover and while its menu is open.",
-            "$value": ""
-          }
-        }
-      }
-    },
     "subsection": {
       "border": {
         "width": {

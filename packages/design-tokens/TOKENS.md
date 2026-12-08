@@ -3132,10 +3132,6 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-section-title-font-weight: initial;
 /* Spec renderer operation section title line height. */
 --kui-spec-renderer-section-title-line-height: initial;
-/* Spec renderer select trigger border radius. */
---kui-spec-renderer-select-border-radius: initial;
-/* Spec renderer select trigger text color on hover and while its menu is open. */
---kui-spec-renderer-select-color-text-hover: initial;
 /* Spec renderer nested section border width. */
 --kui-spec-renderer-subsection-border-width: initial;
 /* Spec renderer nested section background color. */
@@ -8762,18 +8758,6 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-section-title-line-height",
     description: "Spec renderer operation section title line height.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-select-border-radius",
-    description: "Spec renderer select trigger border radius.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-select-color-text-hover",
-    description: "Spec renderer select trigger text color on hover and while its menu is open.",
     category: "component",
     value: null,
   },

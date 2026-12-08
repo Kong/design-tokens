@@ -4670,18 +4670,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-select-border-radius",
-    description: "Spec renderer select trigger border radius.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-select-color-text-hover",
-    description: "Spec renderer select trigger text color on hover and while its menu is open.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-subsection-border-width",
     description: "Spec renderer nested section border width.",
     category: "component",
