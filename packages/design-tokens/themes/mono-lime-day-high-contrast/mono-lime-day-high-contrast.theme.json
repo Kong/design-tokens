@@ -3109,7 +3109,7 @@
     "$description": "Spec renderer table of contents background color.",
     "$value": ""
   },
-  "kui-spec-renderer-toc-color-border-divider": {
+  "kui-spec-renderer-toc-color-border": {
     "$description": "Spec renderer table of contents divider color.",
     "$value": ""
   },

@@ -292,10 +292,8 @@
           "$value": ""
         },
         "border": {
-          "divider": {
-            "$description": "Spec renderer table of contents divider color.",
-            "$value": ""
-          }
+          "$description": "Spec renderer table of contents divider color.",
+          "$value": ""
         }
       },
       "group": {

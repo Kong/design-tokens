@@ -3149,7 +3149,7 @@ Component tokens are documented here for reference. They ship **with no default 
 /* Spec renderer table of contents background color. */
 --kui-spec-renderer-toc-color-background: initial;
 /* Spec renderer table of contents divider color. */
---kui-spec-renderer-toc-color-border-divider: initial;
+--kui-spec-renderer-toc-color-border: initial;
 /* Spec renderer table of contents group title text color. */
 --kui-spec-renderer-toc-group-color-text: initial;
 /* Spec renderer table of contents group title font size. */
@@ -8814,7 +8814,7 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-toc-color-border-divider",
+    name: "--kui-spec-renderer-toc-color-border",
     description: "Spec renderer table of contents divider color.",
     category: "component",
     value: null,

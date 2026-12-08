@@ -4718,7 +4718,7 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-toc-color-border-divider",
+    name: "--kui-spec-renderer-toc-color-border",
     description: "Spec renderer table of contents divider color.",
     category: "component",
     value: null,
