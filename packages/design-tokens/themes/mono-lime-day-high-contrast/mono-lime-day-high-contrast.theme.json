@@ -3049,14 +3049,6 @@
     "$description": "Spec renderer schema property divider and tree line color.",
     "$value": ""
   },
-  "kui-spec-renderer-schema-property-description-color-text": {
-    "$description": "Spec renderer schema property description text color.",
-    "$value": ""
-  },
-  "kui-spec-renderer-schema-property-name-color-text": {
-    "$description": "Spec renderer schema property name text color.",
-    "$value": ""
-  },
   "kui-spec-renderer-schema-property-readonly-color-text": {
     "$description": "Spec renderer schema property read-only label text color.",
     "$value": ""
@@ -3065,20 +3057,12 @@
     "$description": "Spec renderer schema property required label text color.",
     "$value": ""
   },
-  "kui-spec-renderer-schema-property-type-color-text": {
-    "$description": "Spec renderer schema property type and format text color.",
-    "$value": ""
-  },
   "kui-spec-renderer-schema-property-value-border-radius": {
     "$description": "Spec renderer schema property value chip border radius.",
     "$value": ""
   },
   "kui-spec-renderer-schema-property-value-color-background": {
     "$description": "Spec renderer schema property value chip background color.",
-    "$value": ""
-  },
-  "kui-spec-renderer-schema-property-value-color-text": {
-    "$description": "Spec renderer schema property value chip text color.",
     "$value": ""
   },
   "kui-spec-renderer-schema-property-value-shadow-border": {

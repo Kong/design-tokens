@@ -186,22 +186,6 @@
           "$value": ""
         }
       },
-      "description": {
-        "color": {
-          "text": {
-            "$description": "Spec renderer schema property description text color.",
-            "$value": ""
-          }
-        }
-      },
-      "name": {
-        "color": {
-          "text": {
-            "$description": "Spec renderer schema property name text color.",
-            "$value": ""
-          }
-        }
-      },
       "readonly": {
         "color": {
           "text": {
@@ -218,14 +202,6 @@
           }
         }
       },
-      "type": {
-        "color": {
-          "text": {
-            "$description": "Spec renderer schema property type and format text color.",
-            "$value": ""
-          }
-        }
-      },
       "value": {
         "border": {
           "radius": {
@@ -236,10 +212,6 @@
         "color": {
           "background": {
             "$description": "Spec renderer schema property value chip background color.",
-            "$value": ""
-          },
-          "text": {
-            "$description": "Spec renderer schema property value chip text color.",
             "$value": ""
           }
         },

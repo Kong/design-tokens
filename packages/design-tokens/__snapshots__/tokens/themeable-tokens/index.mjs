@@ -4628,18 +4628,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-schema-property-description-color-text",
-    description: "Spec renderer schema property description text color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-schema-property-name-color-text",
-    description: "Spec renderer schema property name text color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-schema-property-readonly-color-text",
     description: "Spec renderer schema property read-only label text color.",
     category: "component",
@@ -4652,12 +4640,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-schema-property-type-color-text",
-    description: "Spec renderer schema property type and format text color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-schema-property-value-border-radius",
     description: "Spec renderer schema property value chip border radius.",
     category: "component",
@@ -4666,12 +4648,6 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-schema-property-value-color-background",
     description: "Spec renderer schema property value chip background color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-schema-property-value-color-text",
-    description: "Spec renderer schema property value chip text color.",
     category: "component",
     value: null,
   },

@@ -3118,22 +3118,14 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-panel-header-color-text: initial;
 /* Spec renderer schema property divider and tree line color. */
 --kui-spec-renderer-schema-property-color-border: initial;
-/* Spec renderer schema property description text color. */
---kui-spec-renderer-schema-property-description-color-text: initial;
-/* Spec renderer schema property name text color. */
---kui-spec-renderer-schema-property-name-color-text: initial;
 /* Spec renderer schema property read-only label text color. */
 --kui-spec-renderer-schema-property-readonly-color-text: initial;
 /* Spec renderer schema property required label text color. */
 --kui-spec-renderer-schema-property-required-color-text: initial;
-/* Spec renderer schema property type and format text color. */
---kui-spec-renderer-schema-property-type-color-text: initial;
 /* Spec renderer schema property value chip border radius. */
 --kui-spec-renderer-schema-property-value-border-radius: initial;
 /* Spec renderer schema property value chip background color. */
 --kui-spec-renderer-schema-property-value-color-background: initial;
-/* Spec renderer schema property value chip text color. */
---kui-spec-renderer-schema-property-value-color-text: initial;
 /* Spec renderer schema property value chip inset border shadow. */
 --kui-spec-renderer-schema-property-value-shadow-border: initial;
 /* Spec renderer operation section border radius. */
@@ -8762,18 +8754,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-schema-property-description-color-text",
-    description: "Spec renderer schema property description text color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-schema-property-name-color-text",
-    description: "Spec renderer schema property name text color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-schema-property-readonly-color-text",
     description: "Spec renderer schema property read-only label text color.",
     category: "component",
@@ -8786,12 +8766,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-schema-property-type-color-text",
-    description: "Spec renderer schema property type and format text color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-schema-property-value-border-radius",
     description: "Spec renderer schema property value chip border radius.",
     category: "component",
@@ -8800,12 +8774,6 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-schema-property-value-color-background",
     description: "Spec renderer schema property value chip background color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-schema-property-value-color-text",
-    description: "Spec renderer schema property value chip text color.",
     category: "component",
     value: null,
   },
