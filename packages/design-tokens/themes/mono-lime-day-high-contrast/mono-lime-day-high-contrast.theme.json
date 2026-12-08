@@ -2973,14 +2973,6 @@
     "$description": "Spec renderer inline code text color in markdown content.",
     "$value": ""
   },
-  "kui-spec-renderer-method-badge-border-radius": {
-    "$description": "Spec renderer HTTP method badge border radius.",
-    "$value": ""
-  },
-  "kui-spec-renderer-method-badge-font-weight": {
-    "$description": "Spec renderer HTTP method badge font weight.",
-    "$value": ""
-  },
   "kui-spec-renderer-operation-color-background": {
     "$description": "Spec renderer operation bar background color.",
     "$value": ""

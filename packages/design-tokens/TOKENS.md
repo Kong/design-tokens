@@ -3080,10 +3080,6 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-inline-code-color-background: initial;
 /* Spec renderer inline code text color in markdown content. */
 --kui-spec-renderer-inline-code-color-text: initial;
-/* Spec renderer HTTP method badge border radius. */
---kui-spec-renderer-method-badge-border-radius: initial;
-/* Spec renderer HTTP method badge font weight. */
---kui-spec-renderer-method-badge-font-weight: initial;
 /* Spec renderer operation bar background color. */
 --kui-spec-renderer-operation-color-background: initial;
 /* Spec renderer operation bar server URL text color. */
@@ -8650,18 +8646,6 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-inline-code-color-text",
     description: "Spec renderer inline code text color in markdown content.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-method-badge-border-radius",
-    description: "Spec renderer HTTP method badge border radius.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-method-badge-font-weight",
-    description: "Spec renderer HTTP method badge font weight.",
     category: "component",
     value: null,
   },

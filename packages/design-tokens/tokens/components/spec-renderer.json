@@ -73,20 +73,6 @@
         }
       }
     },
-    "method_badge": {
-      "border": {
-        "radius": {
-          "$description": "Spec renderer HTTP method badge border radius.",
-          "$value": ""
-        }
-      },
-      "font": {
-        "weight": {
-          "$description": "Spec renderer HTTP method badge font weight.",
-          "$value": ""
-        }
-      }
-    },
     "operation": {
       "color": {
         "background": {

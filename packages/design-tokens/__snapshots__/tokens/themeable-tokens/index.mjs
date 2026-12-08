@@ -4514,18 +4514,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-method-badge-border-radius",
-    description: "Spec renderer HTTP method badge border radius.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-method-badge-font-weight",
-    description: "Spec renderer HTTP method badge font weight.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-operation-color-background",
     description: "Spec renderer operation bar background color.",
     category: "component",
