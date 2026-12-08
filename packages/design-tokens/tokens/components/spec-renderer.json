@@ -3,10 +3,8 @@
     "$type": "component",
     "border": {
       "radius": {
-        "_": {
-          "$description": "Spec renderer border radius for containers: panels, boxed sections, operation bar, previous/next links and select menus.",
-          "$value": ""
-        }
+        "$description": "Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus.",
+        "$value": ""
       }
     },
     "color": {
@@ -15,15 +13,17 @@
           "$description": "Spec renderer background color for surfaces: panel bodies, previous/next links, select menus.",
           "$value": ""
         },
-        "neutral": {
-          "$description": "Spec renderer background color for tinted areas: navigation, panel headers, insets, operation bar, code blocks.",
+        "hover": {
+          "$description": "Spec renderer accent tint background color for hover states: pickers and menu items.",
           "$value": ""
         },
-        "primary": {
-          "hover": {
-            "$description": "Spec renderer accent tint background color for selected, hovered and highlighted items, and value chips.",
-            "$value": ""
-          }
+        "neutral": {
+          "$description": "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
+          "$value": ""
+        },
+        "selected": {
+          "$description": "Spec renderer accent tint background color for selected states: the selected navigation item, open pickers, pressed and selected menu items.",
+          "$value": ""
         }
       },
       "border": {
@@ -41,6 +41,18 @@
         },
         "primary": {
           "$description": "Spec renderer accent text color: selected items, property names, links.",
+          "$value": ""
+        }
+      }
+    },
+    "endpoint": {
+      "color": {
+        "background": {
+          "$description": "Spec renderer endpoint bar background color.",
+          "$value": ""
+        },
+        "text": {
+          "$description": "Spec renderer endpoint bar server URL text color.",
           "$value": ""
         }
       }
@@ -73,27 +85,7 @@
         }
       }
     },
-    "operation": {
-      "color": {
-        "background": {
-          "$description": "Spec renderer operation bar background color.",
-          "$value": ""
-        },
-        "text": {
-          "$description": "Spec renderer operation bar server URL text color.",
-          "$value": ""
-        }
-      },
-      "path": {
-        "color": {
-          "text": {
-            "$description": "Spec renderer operation bar path text color.",
-            "$value": ""
-          }
-        }
-      }
-    },
-    "page_title": {
+    "operation_title": {
       "font": {
         "size": {
           "$description": "Spec renderer page title font size.",
@@ -109,27 +101,13 @@
         "$value": ""
       }
     },
-    "pager": {
-      "border": {
-        "radius": {
-          "$description": "Spec renderer previous/next link border radius.",
-          "$value": ""
-        }
-      },
+    "page_navigation": {
       "color": {
         "background": {
-          "_": {
-            "$description": "Spec renderer previous/next link background color.",
-            "$value": ""
-          },
           "hover": {
             "$description": "Spec renderer previous/next link background color on hover.",
             "$value": ""
           }
-        },
-        "border": {
-          "$description": "Spec renderer previous/next link border color.",
-          "$value": ""
         },
         "text": {
           "_": {
@@ -144,36 +122,18 @@
       }
     },
     "panel": {
-      "border": {
-        "radius": {
-          "$description": "Spec renderer panel border radius.",
-          "$value": ""
-        }
-      },
       "color": {
         "background": {
-          "_": {
-            "$description": "Spec renderer panel content background color.",
-            "$value": ""
-          },
           "inset": {
             "$description": "Spec renderer recessed panel area background color.",
             "$value": ""
           }
-        },
-        "border": {
-          "$description": "Spec renderer panel border color.",
-          "$value": ""
         }
       },
       "header": {
         "color": {
           "background": {
             "$description": "Spec renderer panel header background color.",
-            "$value": ""
-          },
-          "text": {
-            "$description": "Spec renderer panel header text color.",
             "$value": ""
           }
         }
@@ -225,10 +185,6 @@
     },
     "section": {
       "border": {
-        "radius": {
-          "$description": "Spec renderer operation section border radius.",
-          "$value": ""
-        },
         "width": {
           "$description": "Spec renderer operation section border width.",
           "$value": ""
@@ -237,10 +193,6 @@
       "color": {
         "background": {
           "$description": "Spec renderer operation section background color.",
-          "$value": ""
-        },
-        "border": {
-          "$description": "Spec renderer operation section border and title divider color.",
           "$value": ""
         }
       },
@@ -293,25 +245,7 @@
         }
       },
       "color": {
-        "background": {
-          "active": {
-            "$description": "Spec renderer select trigger background color while its menu is open.",
-            "$value": ""
-          },
-          "hover": {
-            "$description": "Spec renderer select trigger background color on hover.",
-            "$value": ""
-          }
-        },
-        "border": {
-          "$description": "Spec renderer select trigger border color.",
-          "$value": ""
-        },
         "text": {
-          "_": {
-            "$description": "Spec renderer select trigger text color.",
-            "$value": ""
-          },
           "hover": {
             "$description": "Spec renderer select trigger text color on hover and while its menu is open.",
             "$value": ""
@@ -364,7 +298,7 @@
           }
         }
       },
-      "group_title": {
+      "group": {
         "color": {
           "text": {
             "$description": "Spec renderer table of contents group title text color.",
@@ -390,16 +324,6 @@
           }
         },
         "color": {
-          "background": {
-            "hover": {
-              "$description": "Spec renderer table of contents item background color on hover.",
-              "$value": ""
-            },
-            "selected": {
-              "$description": "Spec renderer table of contents item background color when selected.",
-              "$value": ""
-            }
-          },
           "text": {
             "_": {
               "$description": "Spec renderer table of contents item text color.",

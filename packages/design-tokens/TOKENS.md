@@ -3054,14 +3054,16 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-slider-track-border-radius: initial;
 /* Slider track (unfilled) background color. */
 --kui-slider-track-color-background: initial;
-/* Spec renderer border radius for containers: panels, boxed sections, operation bar, previous/next links and select menus. */
+/* Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus. */
 --kui-spec-renderer-border-radius: initial;
 /* Spec renderer background color for surfaces: panel bodies, previous/next links, select menus. */
 --kui-spec-renderer-color-background: initial;
-/* Spec renderer background color for tinted areas: navigation, panel headers, insets, operation bar, code blocks. */
+/* Spec renderer accent tint background color for hover states: pickers and menu items. */
+--kui-spec-renderer-color-background-hover: initial;
+/* Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks. */
 --kui-spec-renderer-color-background-neutral: initial;
-/* Spec renderer accent tint background color for selected, hovered and highlighted items, and value chips. */
---kui-spec-renderer-color-background-primary-hover: initial;
+/* Spec renderer accent tint background color for selected states: the selected navigation item, open pickers, pressed and selected menu items. */
+--kui-spec-renderer-color-background-selected: initial;
 /* Spec renderer border and divider color. */
 --kui-spec-renderer-color-border: initial;
 /* Spec renderer default text color. */
@@ -3070,6 +3072,10 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-color-text-neutral: initial;
 /* Spec renderer accent text color: selected items, property names, links. */
 --kui-spec-renderer-color-text-primary: initial;
+/* Spec renderer endpoint bar background color. */
+--kui-spec-renderer-endpoint-color-background: initial;
+/* Spec renderer endpoint bar server URL text color. */
+--kui-spec-renderer-endpoint-color-text: initial;
 /* Spec renderer monospace font family. */
 --kui-spec-renderer-font-family-code: initial;
 /* Spec renderer page and section title font family. */
@@ -3080,42 +3086,22 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-inline-code-color-background: initial;
 /* Spec renderer inline code text color in markdown content. */
 --kui-spec-renderer-inline-code-color-text: initial;
-/* Spec renderer operation bar background color. */
---kui-spec-renderer-operation-color-background: initial;
-/* Spec renderer operation bar server URL text color. */
---kui-spec-renderer-operation-color-text: initial;
-/* Spec renderer operation bar path text color. */
---kui-spec-renderer-operation-path-color-text: initial;
 /* Spec renderer page title font size. */
---kui-spec-renderer-page-title-font-size: initial;
+--kui-spec-renderer-operation-title-font-size: initial;
 /* Spec renderer page title font weight. */
---kui-spec-renderer-page-title-font-weight: initial;
+--kui-spec-renderer-operation-title-font-weight: initial;
 /* Spec renderer page title line height. */
---kui-spec-renderer-page-title-line-height: initial;
-/* Spec renderer previous/next link border radius. */
---kui-spec-renderer-pager-border-radius: initial;
-/* Spec renderer previous/next link background color. */
---kui-spec-renderer-pager-color-background: initial;
+--kui-spec-renderer-operation-title-line-height: initial;
 /* Spec renderer previous/next link background color on hover. */
---kui-spec-renderer-pager-color-background-hover: initial;
-/* Spec renderer previous/next link border color. */
---kui-spec-renderer-pager-color-border: initial;
+--kui-spec-renderer-page-navigation-color-background-hover: initial;
 /* Spec renderer previous/next link text color. */
---kui-spec-renderer-pager-color-text: initial;
+--kui-spec-renderer-page-navigation-color-text: initial;
 /* Spec renderer previous/next link text color on hover. */
---kui-spec-renderer-pager-color-text-hover: initial;
-/* Spec renderer panel border radius. */
---kui-spec-renderer-panel-border-radius: initial;
-/* Spec renderer panel content background color. */
---kui-spec-renderer-panel-color-background: initial;
+--kui-spec-renderer-page-navigation-color-text-hover: initial;
 /* Spec renderer recessed panel area background color. */
 --kui-spec-renderer-panel-color-background-inset: initial;
-/* Spec renderer panel border color. */
---kui-spec-renderer-panel-color-border: initial;
 /* Spec renderer panel header background color. */
 --kui-spec-renderer-panel-header-color-background: initial;
-/* Spec renderer panel header text color. */
---kui-spec-renderer-panel-header-color-text: initial;
 /* Spec renderer schema property divider and tree line color. */
 --kui-spec-renderer-schema-property-color-border: initial;
 /* Spec renderer schema property read-only label text color. */
@@ -3128,14 +3114,10 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-schema-property-value-color-background: initial;
 /* Spec renderer schema property value chip inset border shadow. */
 --kui-spec-renderer-schema-property-value-shadow-border: initial;
-/* Spec renderer operation section border radius. */
---kui-spec-renderer-section-border-radius: initial;
 /* Spec renderer operation section border width. */
 --kui-spec-renderer-section-border-width: initial;
 /* Spec renderer operation section background color. */
 --kui-spec-renderer-section-color-background: initial;
-/* Spec renderer operation section border and title divider color. */
---kui-spec-renderer-section-color-border: initial;
 /* Spec renderer space between operation sections. */
 --kui-spec-renderer-section-gap: initial;
 /* Spec renderer operation section header background color. */
@@ -3152,14 +3134,6 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-section-title-line-height: initial;
 /* Spec renderer select trigger border radius. */
 --kui-spec-renderer-select-border-radius: initial;
-/* Spec renderer select trigger background color while its menu is open. */
---kui-spec-renderer-select-color-background-active: initial;
-/* Spec renderer select trigger background color on hover. */
---kui-spec-renderer-select-color-background-hover: initial;
-/* Spec renderer select trigger border color. */
---kui-spec-renderer-select-color-border: initial;
-/* Spec renderer select trigger text color. */
---kui-spec-renderer-select-color-text: initial;
 /* Spec renderer select trigger text color on hover and while its menu is open. */
 --kui-spec-renderer-select-color-text-hover: initial;
 /* Spec renderer nested section border width. */
@@ -3177,17 +3151,13 @@ Component tokens are documented here for reference. They ship **with no default 
 /* Spec renderer table of contents divider color. */
 --kui-spec-renderer-toc-color-border-divider: initial;
 /* Spec renderer table of contents group title text color. */
---kui-spec-renderer-toc-group-title-color-text: initial;
+--kui-spec-renderer-toc-group-color-text: initial;
 /* Spec renderer table of contents group title font size. */
---kui-spec-renderer-toc-group-title-font-size: initial;
+--kui-spec-renderer-toc-group-font-size: initial;
 /* Spec renderer table of contents group title font weight. */
---kui-spec-renderer-toc-group-title-font-weight: initial;
+--kui-spec-renderer-toc-group-font-weight: initial;
 /* Spec renderer table of contents item border radius. */
 --kui-spec-renderer-toc-item-border-radius: initial;
-/* Spec renderer table of contents item background color on hover. */
---kui-spec-renderer-toc-item-color-background-hover: initial;
-/* Spec renderer table of contents item background color when selected. */
---kui-spec-renderer-toc-item-color-background-selected: initial;
 /* Spec renderer table of contents item text color. */
 --kui-spec-renderer-toc-item-color-text: initial;
 /* Spec renderer table of contents item text color on hover. */
@@ -8563,7 +8533,7 @@ export const KUI_THEMEABLE_TOKENS = [
   },
   {
     name: "--kui-spec-renderer-border-radius",
-    description: "Spec renderer border radius for containers: panels, boxed sections, operation bar, previous/next links and select menus.",
+    description: "Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus.",
     category: "component",
     value: null,
   },
@@ -8574,14 +8544,20 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-color-background-neutral",
-    description: "Spec renderer background color for tinted areas: navigation, panel headers, insets, operation bar, code blocks.",
+    name: "--kui-spec-renderer-color-background-hover",
+    description: "Spec renderer accent tint background color for hover states: pickers and menu items.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-color-background-primary-hover",
-    description: "Spec renderer accent tint background color for selected, hovered and highlighted items, and value chips.",
+    name: "--kui-spec-renderer-color-background-neutral",
+    description: "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-background-selected",
+    description: "Spec renderer accent tint background color for selected states: the selected navigation item, open pickers, pressed and selected menu items.",
     category: "component",
     value: null,
   },
@@ -8606,6 +8582,18 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-color-text-primary",
     description: "Spec renderer accent text color: selected items, property names, links.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-endpoint-color-background",
+    description: "Spec renderer endpoint bar background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-endpoint-color-text",
+    description: "Spec renderer endpoint bar server URL text color.",
     category: "component",
     value: null,
   },
@@ -8640,86 +8628,38 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-operation-color-background",
-    description: "Spec renderer operation bar background color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-operation-color-text",
-    description: "Spec renderer operation bar server URL text color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-operation-path-color-text",
-    description: "Spec renderer operation bar path text color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-page-title-font-size",
+    name: "--kui-spec-renderer-operation-title-font-size",
     description: "Spec renderer page title font size.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-page-title-font-weight",
+    name: "--kui-spec-renderer-operation-title-font-weight",
     description: "Spec renderer page title font weight.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-page-title-line-height",
+    name: "--kui-spec-renderer-operation-title-line-height",
     description: "Spec renderer page title line height.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-pager-border-radius",
-    description: "Spec renderer previous/next link border radius.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-pager-color-background",
-    description: "Spec renderer previous/next link background color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-pager-color-background-hover",
+    name: "--kui-spec-renderer-page-navigation-color-background-hover",
     description: "Spec renderer previous/next link background color on hover.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-pager-color-border",
-    description: "Spec renderer previous/next link border color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-pager-color-text",
+    name: "--kui-spec-renderer-page-navigation-color-text",
     description: "Spec renderer previous/next link text color.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-pager-color-text-hover",
+    name: "--kui-spec-renderer-page-navigation-color-text-hover",
     description: "Spec renderer previous/next link text color on hover.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-panel-border-radius",
-    description: "Spec renderer panel border radius.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-panel-color-background",
-    description: "Spec renderer panel content background color.",
     category: "component",
     value: null,
   },
@@ -8730,20 +8670,8 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-panel-color-border",
-    description: "Spec renderer panel border color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-panel-header-color-background",
     description: "Spec renderer panel header background color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-panel-header-color-text",
-    description: "Spec renderer panel header text color.",
     category: "component",
     value: null,
   },
@@ -8784,12 +8712,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-section-border-radius",
-    description: "Spec renderer operation section border radius.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-section-border-width",
     description: "Spec renderer operation section border width.",
     category: "component",
@@ -8798,12 +8720,6 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-section-color-background",
     description: "Spec renderer operation section background color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-section-color-border",
-    description: "Spec renderer operation section border and title divider color.",
     category: "component",
     value: null,
   },
@@ -8856,30 +8772,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-select-color-background-active",
-    description: "Spec renderer select trigger background color while its menu is open.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-select-color-background-hover",
-    description: "Spec renderer select trigger background color on hover.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-select-color-border",
-    description: "Spec renderer select trigger border color.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-select-color-text",
-    description: "Spec renderer select trigger text color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-select-color-text-hover",
     description: "Spec renderer select trigger text color on hover and while its menu is open.",
     category: "component",
@@ -8928,19 +8820,19 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-toc-group-title-color-text",
+    name: "--kui-spec-renderer-toc-group-color-text",
     description: "Spec renderer table of contents group title text color.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-toc-group-title-font-size",
+    name: "--kui-spec-renderer-toc-group-font-size",
     description: "Spec renderer table of contents group title font size.",
     category: "component",
     value: null,
   },
   {
-    name: "--kui-spec-renderer-toc-group-title-font-weight",
+    name: "--kui-spec-renderer-toc-group-font-weight",
     description: "Spec renderer table of contents group title font weight.",
     category: "component",
     value: null,
@@ -8948,18 +8840,6 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-toc-item-border-radius",
     description: "Spec renderer table of contents item border radius.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-toc-item-color-background-hover",
-    description: "Spec renderer table of contents item background color on hover.",
-    category: "component",
-    value: null,
-  },
-  {
-    name: "--kui-spec-renderer-toc-item-color-background-selected",
-    description: "Spec renderer table of contents item background color when selected.",
     category: "component",
     value: null,
   },
