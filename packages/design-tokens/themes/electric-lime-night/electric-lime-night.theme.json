@@ -3100,10 +3100,6 @@
     "$description": "Spec renderer select trigger text color on hover and while its menu is open.",
     "$value": ""
   },
-  "kui-spec-renderer-subsection-border-radius": {
-    "$description": "Spec renderer nested section border radius.",
-    "$value": ""
-  },
   "kui-spec-renderer-subsection-border-width": {
     "$description": "Spec renderer nested section border width.",
     "$value": ""

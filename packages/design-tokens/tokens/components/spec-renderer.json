@@ -349,10 +349,6 @@
     },
     "subsection": {
       "border": {
-        "radius": {
-          "$description": "Spec renderer nested section border radius.",
-          "$value": ""
-        },
         "width": {
           "$description": "Spec renderer nested section border width.",
           "$value": ""

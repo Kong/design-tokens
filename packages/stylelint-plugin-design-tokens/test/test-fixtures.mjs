@@ -21,7 +21,7 @@ export const USE_PROPER_TOKEN = {
     variantSuffix: '.a { color: $kui-color-text-primary-strong; }',
     // Leading `(?:[a-z0-9-]+-)?` component group AND the variant suffix in one token
     componentPrefixAndVariant: '.a { background-color: var(--kui-button-color-background-hover, $kui-button-color-background-hover); }',
-    // Real shipped component tokens, not synthetic ones. All 1010 shipped tokens were checked
+    // Real shipped component tokens, not synthetic ones. All 1009 shipped tokens were checked
     // against every mapped property: the greedy component-prefix group produces zero spurious
     // matches, so it does not need "hardening".
     methodComponentToken: '.a { background-color: $kui-method-color-background-get; }',

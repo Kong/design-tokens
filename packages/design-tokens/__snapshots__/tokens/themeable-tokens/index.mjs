@@ -4784,12 +4784,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-subsection-border-radius",
-    description: "Spec renderer nested section border radius.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-subsection-border-width",
     description: "Spec renderer nested section border width.",
     category: "component",
