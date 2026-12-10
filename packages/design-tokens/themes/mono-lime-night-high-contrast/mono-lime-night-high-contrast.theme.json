@@ -2934,7 +2934,7 @@
     "$value": ""
   },
   "kui-spec-renderer-color-background-neutral": {
-    "$description": "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
+    "$description": "Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks.",
     "$value": ""
   },
   "kui-spec-renderer-color-background-selected": {
@@ -3009,10 +3009,6 @@
     "$description": "Spec renderer previous/next link text color on hover.",
     "$value": ""
   },
-  "kui-spec-renderer-panel-color-background-inset": {
-    "$description": "Spec renderer recessed panel area background color.",
-    "$value": ""
-  },
   "kui-spec-renderer-panel-header-color-background": {
     "$description": "Spec renderer panel header background color.",
     "$value": ""
@@ -3059,6 +3055,10 @@
   },
   "kui-spec-renderer-section-padding-x": {
     "$description": "Spec renderer operation section horizontal padding.",
+    "$value": ""
+  },
+  "kui-spec-renderer-section-padding-y": {
+    "$description": "Spec renderer operation section header vertical padding.",
     "$value": ""
   },
   "kui-spec-renderer-section-title-color-text": {

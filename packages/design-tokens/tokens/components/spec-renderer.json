@@ -18,7 +18,7 @@
           "$value": ""
         },
         "neutral": {
-          "$description": "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
+          "$description": "Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks.",
           "$value": ""
         },
         "selected": {
@@ -122,14 +122,6 @@
       }
     },
     "panel": {
-      "color": {
-        "background": {
-          "inset": {
-            "$description": "Spec renderer recessed panel area background color.",
-            "$value": ""
-          }
-        }
-      },
       "header": {
         "color": {
           "background": {
@@ -211,6 +203,10 @@
       "padding": {
         "x": {
           "$description": "Spec renderer operation section horizontal padding.",
+          "$value": ""
+        },
+        "y": {
+          "$description": "Spec renderer operation section header vertical padding.",
           "$value": ""
         }
       },

@@ -3060,7 +3060,7 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-color-background: initial;
 /* Spec renderer accent tint background color for hover states: pickers and menu items. */
 --kui-spec-renderer-color-background-hover: initial;
-/* Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks. */
+/* Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks. */
 --kui-spec-renderer-color-background-neutral: initial;
 /* Spec renderer accent tint background color for selected states: the selected navigation item, open pickers, pressed and selected menu items. */
 --kui-spec-renderer-color-background-selected: initial;
@@ -3098,8 +3098,6 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-page-navigation-color-text: initial;
 /* Spec renderer previous/next link text color on hover. */
 --kui-spec-renderer-page-navigation-color-text-hover: initial;
-/* Spec renderer recessed panel area background color. */
---kui-spec-renderer-panel-color-background-inset: initial;
 /* Spec renderer panel header background color. */
 --kui-spec-renderer-panel-header-color-background: initial;
 /* Spec renderer schema property divider and tree line color. */
@@ -3124,6 +3122,8 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-spec-renderer-section-header-color-background: initial;
 /* Spec renderer operation section horizontal padding. */
 --kui-spec-renderer-section-padding-x: initial;
+/* Spec renderer operation section header vertical padding. */
+--kui-spec-renderer-section-padding-y: initial;
 /* Spec renderer operation section title text color. */
 --kui-spec-renderer-section-title-color-text: initial;
 /* Spec renderer operation section title font size. */
@@ -8547,7 +8547,7 @@ export const KUI_THEMEABLE_TOKENS = [
   },
   {
     name: "--kui-spec-renderer-color-background-neutral",
-    description: "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
+    description: "Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks.",
     category: "component",
     value: null,
   },
@@ -8660,12 +8660,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-panel-color-background-inset",
-    description: "Spec renderer recessed panel area background color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-panel-header-color-background",
     description: "Spec renderer panel header background color.",
     category: "component",
@@ -8734,6 +8728,12 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-section-padding-x",
     description: "Spec renderer operation section horizontal padding.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-padding-y",
+    description: "Spec renderer operation section header vertical padding.",
     category: "component",
     value: null,
   },
@@ -10423,7 +10423,7 @@ border-radius: var(--kui-button-border-radius-medium, var(--kui-border-radius-30
 
 Never reference a component token without that semantic fallback — on its own it is unset unless a theme writes it.
 
-Component token sets are not limited to Kongponents. `--kui-spec-renderer-*` styles [`@kong/spec-renderer`](https://github.com/Kong/spec-renderer), Kong's OpenAPI/AsyncAPI documentation renderer — a product-level component with its own [theming guide](https://github.com/Kong/spec-renderer/blob/main/docs/theming.md) describing what each token styles.
+Component token sets are limited to Kongponents and `--kui-spec-renderer-*` styles [`@kong/spec-renderer`](https://github.com/Kong/spec-renderer), Kong's OpenAPI/AsyncAPI documentation renderer — a product-level component with its own [theming guide](https://github.com/Kong/spec-renderer/blob/main/docs/theming.md) describing what each token styles.
 
 ### Linting
 

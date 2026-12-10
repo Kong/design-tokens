@@ -4455,7 +4455,7 @@ export const KUI_THEMEABLE_TOKENS = [
   },
   {
     name: "--kui-spec-renderer-color-background-neutral",
-    description: "Spec renderer background color for tinted areas: navigation, panel headers, insets, endpoint bar, code blocks.",
+    description: "Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks.",
     category: "component",
     value: null,
   },
@@ -4568,12 +4568,6 @@ export const KUI_THEMEABLE_TOKENS = [
     value: null,
   },
   {
-    name: "--kui-spec-renderer-panel-color-background-inset",
-    description: "Spec renderer recessed panel area background color.",
-    category: "component",
-    value: null,
-  },
-  {
     name: "--kui-spec-renderer-panel-header-color-background",
     description: "Spec renderer panel header background color.",
     category: "component",
@@ -4642,6 +4636,12 @@ export const KUI_THEMEABLE_TOKENS = [
   {
     name: "--kui-spec-renderer-section-padding-x",
     description: "Spec renderer operation section horizontal padding.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-padding-y",
+    description: "Spec renderer operation section header vertical padding.",
     category: "component",
     value: null,
   },
