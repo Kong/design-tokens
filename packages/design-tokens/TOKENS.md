@@ -3054,6 +3054,120 @@ Component tokens are documented here for reference. They ship **with no default 
 --kui-slider-track-border-radius: initial;
 /* Slider track (unfilled) background color. */
 --kui-slider-track-color-background: initial;
+/* Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus. */
+--kui-spec-renderer-border-radius: initial;
+/* Spec renderer background color for surfaces: panel bodies, previous/next links, select menus. */
+--kui-spec-renderer-color-background: initial;
+/* Spec renderer accent tint background color for hover states: pickers and menu items. */
+--kui-spec-renderer-color-background-hover: initial;
+/* Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks. */
+--kui-spec-renderer-color-background-neutral: initial;
+/* Spec renderer accent tint background color for selected states: the selected navigation item, open pickers, pressed and selected menu items. */
+--kui-spec-renderer-color-background-selected: initial;
+/* Spec renderer border and divider color. */
+--kui-spec-renderer-color-border: initial;
+/* Spec renderer default text color. */
+--kui-spec-renderer-color-text: initial;
+/* Spec renderer secondary text and icon color. */
+--kui-spec-renderer-color-text-neutral: initial;
+/* Spec renderer accent text color: selected items, property names, links. */
+--kui-spec-renderer-color-text-primary: initial;
+/* Spec renderer endpoint bar background color. */
+--kui-spec-renderer-endpoint-color-background: initial;
+/* Spec renderer endpoint bar server URL text color. */
+--kui-spec-renderer-endpoint-color-text: initial;
+/* Spec renderer monospace font family. */
+--kui-spec-renderer-font-family-code: initial;
+/* Spec renderer page and section title font family. */
+--kui-spec-renderer-font-family-heading: initial;
+/* Spec renderer default text font family. */
+--kui-spec-renderer-font-family-text: initial;
+/* Spec renderer inline code background color in markdown content. */
+--kui-spec-renderer-inline-code-color-background: initial;
+/* Spec renderer inline code text color in markdown content. */
+--kui-spec-renderer-inline-code-color-text: initial;
+/* Spec renderer page title font size. */
+--kui-spec-renderer-operation-title-font-size: initial;
+/* Spec renderer page title font weight. */
+--kui-spec-renderer-operation-title-font-weight: initial;
+/* Spec renderer page title line height. */
+--kui-spec-renderer-operation-title-line-height: initial;
+/* Spec renderer previous/next link background color on hover. */
+--kui-spec-renderer-page-navigation-color-background-hover: initial;
+/* Spec renderer previous/next link text color. */
+--kui-spec-renderer-page-navigation-color-text: initial;
+/* Spec renderer previous/next link text color on hover. */
+--kui-spec-renderer-page-navigation-color-text-hover: initial;
+/* Spec renderer panel header background color. */
+--kui-spec-renderer-panel-header-color-background: initial;
+/* Spec renderer schema property divider and tree line color. */
+--kui-spec-renderer-schema-property-color-border: initial;
+/* Spec renderer schema property read-only label text color. */
+--kui-spec-renderer-schema-property-readonly-color-text: initial;
+/* Spec renderer schema property required label text color. */
+--kui-spec-renderer-schema-property-required-color-text: initial;
+/* Spec renderer schema property value chip border radius. */
+--kui-spec-renderer-schema-property-value-border-radius: initial;
+/* Spec renderer schema property value chip background color. */
+--kui-spec-renderer-schema-property-value-color-background: initial;
+/* Spec renderer schema property value chip inset border shadow. */
+--kui-spec-renderer-schema-property-value-shadow-border: initial;
+/* Spec renderer operation section border width. */
+--kui-spec-renderer-section-border-width: initial;
+/* Spec renderer operation section background color. */
+--kui-spec-renderer-section-color-background: initial;
+/* Spec renderer space between operation sections. */
+--kui-spec-renderer-section-gap: initial;
+/* Spec renderer operation section header background color. */
+--kui-spec-renderer-section-header-color-background: initial;
+/* Spec renderer operation section horizontal padding. */
+--kui-spec-renderer-section-padding-x: initial;
+/* Spec renderer operation section header vertical padding. */
+--kui-spec-renderer-section-padding-y: initial;
+/* Spec renderer operation section title text color. */
+--kui-spec-renderer-section-title-color-text: initial;
+/* Spec renderer operation section title font size. */
+--kui-spec-renderer-section-title-font-size: initial;
+/* Spec renderer operation section title font weight. */
+--kui-spec-renderer-section-title-font-weight: initial;
+/* Spec renderer operation section title line height. */
+--kui-spec-renderer-section-title-line-height: initial;
+/* Spec renderer nested section border width. */
+--kui-spec-renderer-subsection-border-width: initial;
+/* Spec renderer nested section background color. */
+--kui-spec-renderer-subsection-color-background: initial;
+/* Spec renderer nested section header background color. */
+--kui-spec-renderer-subsection-header-color-background: initial;
+/* Spec renderer nested section horizontal padding. */
+--kui-spec-renderer-subsection-padding-x: initial;
+/* Spec renderer nested section header vertical padding. */
+--kui-spec-renderer-subsection-padding-y: initial;
+/* Spec renderer table of contents background color. */
+--kui-spec-renderer-toc-color-background: initial;
+/* Spec renderer table of contents divider color. */
+--kui-spec-renderer-toc-color-border: initial;
+/* Spec renderer table of contents group title text color. */
+--kui-spec-renderer-toc-group-color-text: initial;
+/* Spec renderer table of contents group title font size. */
+--kui-spec-renderer-toc-group-font-size: initial;
+/* Spec renderer table of contents group title font weight. */
+--kui-spec-renderer-toc-group-font-weight: initial;
+/* Spec renderer table of contents item border radius. */
+--kui-spec-renderer-toc-item-border-radius: initial;
+/* Spec renderer table of contents item text color. */
+--kui-spec-renderer-toc-item-color-text: initial;
+/* Spec renderer table of contents item text color on hover. */
+--kui-spec-renderer-toc-item-color-text-hover: initial;
+/* Spec renderer table of contents item text color when selected. */
+--kui-spec-renderer-toc-item-color-text-selected: initial;
+/* Spec renderer table of contents item font size. */
+--kui-spec-renderer-toc-item-font-size: initial;
+/* Spec renderer table of contents item font weight. */
+--kui-spec-renderer-toc-item-font-weight: initial;
+/* Spec renderer table of contents item font weight when selected. */
+--kui-spec-renderer-toc-item-font-weight-selected: initial;
+/* Spec renderer table of contents item padding. */
+--kui-spec-renderer-toc-item-padding: initial;
 /* Stepper step indicator (circle) border radius. */
 --kui-stepper-border-radius: initial;
 /* Stepper step indicator (circle) border width, applied to incomplete (default) steps. */
@@ -8414,6 +8528,348 @@ export const KUI_THEMEABLE_TOKENS = [
     value: "auto",
   },
   {
+    name: "--kui-spec-renderer-border-radius",
+    description: "Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-background",
+    description: "Spec renderer background color for surfaces: panel bodies, previous/next links, select menus.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-background-hover",
+    description: "Spec renderer accent tint background color for hover states: pickers and menu items.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-background-neutral",
+    description: "Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-background-selected",
+    description: "Spec renderer accent tint background color for selected states: the selected navigation item, open pickers, pressed and selected menu items.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-border",
+    description: "Spec renderer border and divider color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-text",
+    description: "Spec renderer default text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-text-neutral",
+    description: "Spec renderer secondary text and icon color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-color-text-primary",
+    description: "Spec renderer accent text color: selected items, property names, links.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-endpoint-color-background",
+    description: "Spec renderer endpoint bar background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-endpoint-color-text",
+    description: "Spec renderer endpoint bar server URL text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-font-family-code",
+    description: "Spec renderer monospace font family.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-font-family-heading",
+    description: "Spec renderer page and section title font family.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-font-family-text",
+    description: "Spec renderer default text font family.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-inline-code-color-background",
+    description: "Spec renderer inline code background color in markdown content.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-inline-code-color-text",
+    description: "Spec renderer inline code text color in markdown content.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-operation-title-font-size",
+    description: "Spec renderer page title font size.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-operation-title-font-weight",
+    description: "Spec renderer page title font weight.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-operation-title-line-height",
+    description: "Spec renderer page title line height.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-page-navigation-color-background-hover",
+    description: "Spec renderer previous/next link background color on hover.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-page-navigation-color-text",
+    description: "Spec renderer previous/next link text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-page-navigation-color-text-hover",
+    description: "Spec renderer previous/next link text color on hover.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-panel-header-color-background",
+    description: "Spec renderer panel header background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-schema-property-color-border",
+    description: "Spec renderer schema property divider and tree line color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-schema-property-readonly-color-text",
+    description: "Spec renderer schema property read-only label text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-schema-property-required-color-text",
+    description: "Spec renderer schema property required label text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-schema-property-value-border-radius",
+    description: "Spec renderer schema property value chip border radius.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-schema-property-value-color-background",
+    description: "Spec renderer schema property value chip background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-schema-property-value-shadow-border",
+    description: "Spec renderer schema property value chip inset border shadow.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-border-width",
+    description: "Spec renderer operation section border width.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-color-background",
+    description: "Spec renderer operation section background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-gap",
+    description: "Spec renderer space between operation sections.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-header-color-background",
+    description: "Spec renderer operation section header background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-padding-x",
+    description: "Spec renderer operation section horizontal padding.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-padding-y",
+    description: "Spec renderer operation section header vertical padding.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-title-color-text",
+    description: "Spec renderer operation section title text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-title-font-size",
+    description: "Spec renderer operation section title font size.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-title-font-weight",
+    description: "Spec renderer operation section title font weight.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-section-title-line-height",
+    description: "Spec renderer operation section title line height.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-subsection-border-width",
+    description: "Spec renderer nested section border width.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-subsection-color-background",
+    description: "Spec renderer nested section background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-subsection-header-color-background",
+    description: "Spec renderer nested section header background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-subsection-padding-x",
+    description: "Spec renderer nested section horizontal padding.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-subsection-padding-y",
+    description: "Spec renderer nested section header vertical padding.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-color-background",
+    description: "Spec renderer table of contents background color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-color-border",
+    description: "Spec renderer table of contents divider color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-group-color-text",
+    description: "Spec renderer table of contents group title text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-group-font-size",
+    description: "Spec renderer table of contents group title font size.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-group-font-weight",
+    description: "Spec renderer table of contents group title font weight.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-border-radius",
+    description: "Spec renderer table of contents item border radius.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-color-text",
+    description: "Spec renderer table of contents item text color.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-color-text-hover",
+    description: "Spec renderer table of contents item text color on hover.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-color-text-selected",
+    description: "Spec renderer table of contents item text color when selected.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-font-size",
+    description: "Spec renderer table of contents item font size.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-font-weight",
+    description: "Spec renderer table of contents item font weight.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-font-weight-selected",
+    description: "Spec renderer table of contents item font weight when selected.",
+    category: "component",
+    value: null,
+  },
+  {
+    name: "--kui-spec-renderer-toc-item-padding",
+    description: "Spec renderer table of contents item padding.",
+    category: "component",
+    value: null,
+  },
+  {
     name: "--kui-status-color-100",
     description: "Color representing response status code 100 (blue.20).",
     category: "status",
@@ -9966,6 +10422,8 @@ border-radius: var(--kui-button-border-radius-medium, var(--kui-border-radius-30
 ```
 
 Never reference a component token without that semantic fallback — on its own it is unset unless a theme writes it.
+
+Component token sets are limited to Kongponents and `--kui-spec-renderer-*` styles [`@kong/spec-renderer`](https://github.com/Kong/spec-renderer), Kong's OpenAPI/AsyncAPI documentation renderer — a product-level component with its own [theming guide](https://github.com/Kong/spec-renderer/blob/main/docs/theming.md) describing what each token styles.
 
 ### Linting
 

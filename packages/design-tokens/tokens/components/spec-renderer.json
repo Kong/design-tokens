@@ -1,0 +1,343 @@
+{
+  "spec_renderer": {
+    "$type": "component",
+    "border": {
+      "radius": {
+        "$description": "Spec renderer border radius for containers: panels, boxed sections, endpoint bar, previous/next links and select menus.",
+        "$value": ""
+      }
+    },
+    "color": {
+      "background": {
+        "_": {
+          "$description": "Spec renderer background color for surfaces: panel bodies, previous/next links, select menus.",
+          "$value": ""
+        },
+        "hover": {
+          "$description": "Spec renderer accent tint background color for hover states: pickers and menu items.",
+          "$value": ""
+        },
+        "neutral": {
+          "$description": "Spec renderer background color for tinted areas: navigation, panel headers, the Try It body and detail boxes, endpoint bar, code blocks.",
+          "$value": ""
+        },
+        "selected": {
+          "$description": "Spec renderer accent tint background color for selected states: the selected navigation item, open pickers, pressed and selected menu items.",
+          "$value": ""
+        }
+      },
+      "border": {
+        "$description": "Spec renderer border and divider color.",
+        "$value": ""
+      },
+      "text": {
+        "_": {
+          "$description": "Spec renderer default text color.",
+          "$value": ""
+        },
+        "neutral": {
+          "$description": "Spec renderer secondary text and icon color.",
+          "$value": ""
+        },
+        "primary": {
+          "$description": "Spec renderer accent text color: selected items, property names, links.",
+          "$value": ""
+        }
+      }
+    },
+    "endpoint": {
+      "color": {
+        "background": {
+          "$description": "Spec renderer endpoint bar background color.",
+          "$value": ""
+        },
+        "text": {
+          "$description": "Spec renderer endpoint bar server URL text color.",
+          "$value": ""
+        }
+      }
+    },
+    "font": {
+      "family": {
+        "code": {
+          "$description": "Spec renderer monospace font family.",
+          "$value": ""
+        },
+        "heading": {
+          "$description": "Spec renderer page and section title font family.",
+          "$value": ""
+        },
+        "text": {
+          "$description": "Spec renderer default text font family.",
+          "$value": ""
+        }
+      }
+    },
+    "inline_code": {
+      "color": {
+        "background": {
+          "$description": "Spec renderer inline code background color in markdown content.",
+          "$value": ""
+        },
+        "text": {
+          "$description": "Spec renderer inline code text color in markdown content.",
+          "$value": ""
+        }
+      }
+    },
+    "operation_title": {
+      "font": {
+        "size": {
+          "$description": "Spec renderer page title font size.",
+          "$value": ""
+        },
+        "weight": {
+          "$description": "Spec renderer page title font weight.",
+          "$value": ""
+        }
+      },
+      "line_height": {
+        "$description": "Spec renderer page title line height.",
+        "$value": ""
+      }
+    },
+    "page_navigation": {
+      "color": {
+        "background": {
+          "hover": {
+            "$description": "Spec renderer previous/next link background color on hover.",
+            "$value": ""
+          }
+        },
+        "text": {
+          "_": {
+            "$description": "Spec renderer previous/next link text color.",
+            "$value": ""
+          },
+          "hover": {
+            "$description": "Spec renderer previous/next link text color on hover.",
+            "$value": ""
+          }
+        }
+      }
+    },
+    "panel": {
+      "header": {
+        "color": {
+          "background": {
+            "$description": "Spec renderer panel header background color.",
+            "$value": ""
+          }
+        }
+      }
+    },
+    "schema_property": {
+      "color": {
+        "border": {
+          "$description": "Spec renderer schema property divider and tree line color.",
+          "$value": ""
+        }
+      },
+      "readonly": {
+        "color": {
+          "text": {
+            "$description": "Spec renderer schema property read-only label text color.",
+            "$value": ""
+          }
+        }
+      },
+      "required": {
+        "color": {
+          "text": {
+            "$description": "Spec renderer schema property required label text color.",
+            "$value": ""
+          }
+        }
+      },
+      "value": {
+        "border": {
+          "radius": {
+            "$description": "Spec renderer schema property value chip border radius.",
+            "$value": ""
+          }
+        },
+        "color": {
+          "background": {
+            "$description": "Spec renderer schema property value chip background color.",
+            "$value": ""
+          }
+        },
+        "shadow": {
+          "border": {
+            "$description": "Spec renderer schema property value chip inset border shadow.",
+            "$value": ""
+          }
+        }
+      }
+    },
+    "section": {
+      "border": {
+        "width": {
+          "$description": "Spec renderer operation section border width.",
+          "$value": ""
+        }
+      },
+      "color": {
+        "background": {
+          "$description": "Spec renderer operation section background color.",
+          "$value": ""
+        }
+      },
+      "gap": {
+        "$description": "Spec renderer space between operation sections.",
+        "$value": ""
+      },
+      "header": {
+        "color": {
+          "background": {
+            "$description": "Spec renderer operation section header background color.",
+            "$value": ""
+          }
+        }
+      },
+      "padding": {
+        "x": {
+          "$description": "Spec renderer operation section horizontal padding.",
+          "$value": ""
+        },
+        "y": {
+          "$description": "Spec renderer operation section header vertical padding.",
+          "$value": ""
+        }
+      },
+      "title": {
+        "color": {
+          "text": {
+            "$description": "Spec renderer operation section title text color.",
+            "$value": ""
+          }
+        },
+        "font": {
+          "size": {
+            "$description": "Spec renderer operation section title font size.",
+            "$value": ""
+          },
+          "weight": {
+            "$description": "Spec renderer operation section title font weight.",
+            "$value": ""
+          }
+        },
+        "line_height": {
+          "$description": "Spec renderer operation section title line height.",
+          "$value": ""
+        }
+      }
+    },
+    "subsection": {
+      "border": {
+        "width": {
+          "$description": "Spec renderer nested section border width.",
+          "$value": ""
+        }
+      },
+      "color": {
+        "background": {
+          "$description": "Spec renderer nested section background color.",
+          "$value": ""
+        }
+      },
+      "header": {
+        "color": {
+          "background": {
+            "$description": "Spec renderer nested section header background color.",
+            "$value": ""
+          }
+        }
+      },
+      "padding": {
+        "x": {
+          "$description": "Spec renderer nested section horizontal padding.",
+          "$value": ""
+        },
+        "y": {
+          "$description": "Spec renderer nested section header vertical padding.",
+          "$value": ""
+        }
+      }
+    },
+    "toc": {
+      "color": {
+        "background": {
+          "$description": "Spec renderer table of contents background color.",
+          "$value": ""
+        },
+        "border": {
+          "$description": "Spec renderer table of contents divider color.",
+          "$value": ""
+        }
+      },
+      "group": {
+        "color": {
+          "text": {
+            "$description": "Spec renderer table of contents group title text color.",
+            "$value": ""
+          }
+        },
+        "font": {
+          "size": {
+            "$description": "Spec renderer table of contents group title font size.",
+            "$value": ""
+          },
+          "weight": {
+            "$description": "Spec renderer table of contents group title font weight.",
+            "$value": ""
+          }
+        }
+      },
+      "item": {
+        "border": {
+          "radius": {
+            "$description": "Spec renderer table of contents item border radius.",
+            "$value": ""
+          }
+        },
+        "color": {
+          "text": {
+            "_": {
+              "$description": "Spec renderer table of contents item text color.",
+              "$value": ""
+            },
+            "hover": {
+              "$description": "Spec renderer table of contents item text color on hover.",
+              "$value": ""
+            },
+            "selected": {
+              "$description": "Spec renderer table of contents item text color when selected.",
+              "$value": ""
+            }
+          }
+        },
+        "font": {
+          "size": {
+            "$description": "Spec renderer table of contents item font size.",
+            "$value": ""
+          },
+          "weight": {
+            "_": {
+              "$description": "Spec renderer table of contents item font weight.",
+              "$value": ""
+            },
+            "selected": {
+              "$description": "Spec renderer table of contents item font weight when selected.",
+              "$value": ""
+            }
+          }
+        },
+        "padding": {
+          "$description": "Spec renderer table of contents item padding.",
+          "$value": ""
+        }
+      }
+    }
+  }
+}
