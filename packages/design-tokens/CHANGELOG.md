@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.6.0](https://github.com/Kong/design-tokens/compare/@kong/design-tokens@3.5.3...@kong/design-tokens@3.6.0) (2026-12-10)
+
+### Features
+
+* **tokens:** add spec renderer component tokens ([#751](https://github.com/Kong/design-tokens/issues/751)) ([347f664](https://github.com/Kong/design-tokens/commit/347f6648990f7c661b740f9e4facbe188c008bea))
+
 ## [3.5.3](https://github.com/Kong/design-tokens/compare/@kong/design-tokens@3.5.2...@kong/design-tokens@3.5.3) (2026-11-09)
 
 ### Bug Fixes

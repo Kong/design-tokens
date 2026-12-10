@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.1.0](https://github.com/Kong/design-tokens/compare/@kong/stylelint-plugin-design-tokens@2.0.4...@kong/stylelint-plugin-design-tokens@2.1.0) (2026-12-10)
+
+### Features
+
+* **tokens:** add spec renderer component tokens ([#751](https://github.com/Kong/design-tokens/issues/751)) ([347f664](https://github.com/Kong/design-tokens/commit/347f6648990f7c661b740f9e4facbe188c008bea))
+
 ## [2.0.4](https://github.com/Kong/design-tokens/compare/@kong/stylelint-plugin-design-tokens@2.0.3...@kong/stylelint-plugin-design-tokens@2.0.4) (2026-10-29)
 
 ### Bug Fixes
