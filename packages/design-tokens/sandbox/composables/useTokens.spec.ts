@@ -288,8 +288,8 @@ describe('useTokens composable', () => {
 })
 
 describe('THEMES', () => {
-  it('lists all 10 repo themes with classic-day first (the default)', () => {
-    expect(THEMES).toHaveLength(10)
+  it('lists all 12 repo themes with classic-day first (the default)', () => {
+    expect(THEMES).toHaveLength(12)
     expect(THEMES[0].id).toBe('classic-day')
     expect(THEMES.map((t) => t.id)).toEqual([
       'classic-day',
@@ -302,6 +302,8 @@ describe('THEMES', () => {
       'mono-lime-day-high-contrast',
       'mono-lime-night',
       'mono-lime-night-high-contrast',
+      'flag-father-day',
+      'flag-father-night',
     ])
   })
 
