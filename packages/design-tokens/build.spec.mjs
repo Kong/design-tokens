@@ -1,5 +1,6 @@
 import { describe, it, expect, beforeAll } from 'vitest'
 import { readFile } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -12,6 +13,166 @@ const DIST_ROOT = join(__dirname, 'dist')
 /** @param {string} relativePath */
 async function distFile(relativePath) {
   return readFile(join(DIST_ROOT, relativePath), 'utf-8')
+}
+
+/**
+ * The cascade layer every theme stylesheet must use. Downstream apps (Konnect Portal) import
+ * `@kong/design-tokens/themes/<name>.css` and rely on this layer to keep their own unlayered
+ * `:root {}` overrides winning over theme values. Renaming the layer, or emitting any declaration
+ * outside it, changes which stylesheet wins and breaks those apps.
+ *
+ * Deliberately NOT shared with `platforms/themes.mjs` (which hardcodes its own copy in the
+ * css/kui-theme format): the test must FAIL when someone renames the layer, so the two literals
+ * are meant to drift apart on a rename. If this constant is ever extracted to a shared module,
+ * the hardcoded '@layer kui.theme' regexes in the negative fixtures below must be updated too.
+ */
+const THEME_CASCADE_LAYER = 'kui.theme'
+
+/**
+ * Split on semicolons outside quoted strings, so a value like `url("data:...;...")`
+ * stays in one piece.
+ * @param {string} text - Text to split.
+ * @returns {string[]} Segments between unquoted semicolons, last one included.
+ */
+function splitUnquoted(text) {
+  const segments = []
+  let current = ''
+  let quote = ''
+  for (const char of text) {
+    if (quote) {
+      current += char
+      if (char === quote) quote = ''
+    } else if (char === '"' || char === '\'') {
+      quote = char
+      current += char
+    } else if (char === ';') {
+      segments.push(current)
+      current = ''
+    } else {
+      current += char
+    }
+  }
+  segments.push(current)
+  return segments
+}
+
+/**
+ * Parse CSS into a block tree, ignoring comments. A node's `text` holds only the text directly
+ * inside its own braces (a nested block's prelude is on the child, not the parent), which makes
+ * "is this declaration inside the layer?" answerable without a full CSS parser.
+ * @param {string} css - Stylesheet source.
+ * @returns {{ prelude: string, text: string, children: any[] }} Root node, `prelude` empty.
+ */
+function parseCssBlocks(css) {
+  const src = css.replace(/\/\*[\s\S]*?\*\//g, '')
+  const root = { prelude: '', text: '', children: [] }
+  /** @type {Array<{ prelude: string, text: string, children: any[] }>} */
+  const stack = [root]
+  let text = ''
+  let quote = ''
+  for (const char of src) {
+    // Inside a quoted string, braces and semicolons are data, not structure.
+    if (quote) {
+      if (char === quote) quote = ''
+      text += char
+    } else if (char === '"' || char === '\'') {
+      quote = char
+      text += char
+    } else if (char === '{') {
+      // A declaration written before a nested block lands in the same accumulated text:
+      // `--x: 1; .child {`. Split it so the stray declaration stays with the parent and the
+      // selector alone becomes the child's prelude.
+      const segments = splitUnquoted(text)
+      const prelude = segments.pop().trim()
+      const strayDeclarations = segments.map(segment => segment.trim()).filter(Boolean)
+      if (strayDeclarations.length) stack.at(-1).text += `${strayDeclarations.join(';')};`
+      const node = { prelude, text: '', children: [] }
+      stack.at(-1).children.push(node)
+      stack.push(node)
+      text = ''
+    } else if (char === '}') {
+      if (stack.length === 1) {
+        // Stray '}' past the last open block: keep it in the root text so the audit reports
+        // malformed output instead of crashing.
+        root.text += `${text}${char}`
+      } else {
+        stack.pop().text += text
+      }
+      text = ''
+    } else {
+      text += char
+    }
+  }
+  root.text += text
+  return root
+}
+
+/**
+ * Check a compiled theme stylesheet against the cascade contract downstream apps depend on: the
+ * file is exactly one `@layer kui.theme` block holding exactly one `[data-kui-theme="<name>"]`
+ * rule, and every declaration sits inside that rule. A bare `toContain('@layer kui.theme {')`
+ * passes even when declarations leak outside the layer or the selector sits elsewhere, so the
+ * structure is checked instead of the substring.
+ * @param {string} css - Compiled theme stylesheet.
+ * @param {string} themeName - Expected theme name in the `[data-kui-theme]` selector.
+ * @returns {string[]} One message per violation; empty when the contract holds.
+ */
+function auditThemeLayerContract(css, themeName) {
+  const violations = []
+  const root = parseCssBlocks(css)
+
+  if (root.text.trim()) {
+    violations.push(`text outside any block: ${JSON.stringify(root.text.trim().slice(0, 80))}`)
+  }
+  if (root.children.length !== 1) {
+    violations.push(`expected exactly 1 top-level block, found ${root.children.length}`)
+  }
+
+  const layer = root.children.find(node => node.prelude === `@layer ${THEME_CASCADE_LAYER}`)
+  if (!layer) {
+    violations.push(`missing a single top-level "@layer ${THEME_CASCADE_LAYER}" block`)
+    return violations
+  }
+  const otherTopLevel = root.children.filter(node => node !== layer)
+  for (const node of otherTopLevel) {
+    // Unlayered rules rank above layered ones, so they would silently outrank a host app's
+    // unlayered `:root {}` overrides.
+    violations.push(
+      node.prelude === `@layer ${THEME_CASCADE_LAYER}`
+        ? `duplicate "@layer ${THEME_CASCADE_LAYER}" block`
+        : `unlayered top-level block outside @layer ${THEME_CASCADE_LAYER}: "${node.prelude}"`,
+    )
+  }
+
+  if (layer.text.trim()) {
+    violations.push(`text directly inside @layer ${THEME_CASCADE_LAYER} (belongs in the selector rule): ${JSON.stringify(layer.text.trim().slice(0, 80))}`)
+  }
+  if (layer.children.length !== 1) {
+    violations.push(`@layer ${THEME_CASCADE_LAYER} must hold exactly 1 rule, found ${layer.children.length}`)
+  }
+
+  const rule = layer.children[0]
+  if (!rule) return violations
+  if (rule.prelude !== `[data-kui-theme="${themeName}"]`) {
+    violations.push(`expected selector [data-kui-theme="${themeName}"], found "${rule.prelude}"`)
+  }
+  if (rule.children.length) {
+    violations.push(`nested block inside the theme rule: "${rule.children[0].prelude}"`)
+  }
+
+  const declarations = splitUnquoted(rule.text).map(entry => entry.trim()).filter(Boolean)
+  if (!declarations.length) violations.push('theme rule declares no custom properties')
+  for (const declaration of declarations) {
+    const match = declaration.match(/^(--kui-[a-z0-9-]+)\s*:\s*(.+)$/)
+    if (!match) {
+      violations.push(`not a --kui-* custom property declaration: ${JSON.stringify(declaration.slice(0, 80))}`)
+      continue
+    }
+    if (declaration.includes('!important')) {
+      violations.push(`${match[1]} uses !important, which would beat host app overrides`)
+    }
+  }
+  return violations
 }
 
 const EXPECTED_DIST_FILES = [
@@ -783,6 +944,13 @@ describe('dist/themes/', () => {
     }
   })
 
+  it('CSS files put every declaration inside @layer kui.theme > [data-kui-theme]', () => {
+    for (const { name } of THEMES) {
+      const violations = auditThemeLayerContract(themes[name].css, name)
+      expect(violations, `${name}.css breaks the cascade layer contract:\n${violations.join('\n')}`).toEqual([])
+    }
+  })
+
   it('CSS files contain only resolved values (no DTCG references or var() calls)', () => {
     for (const { name } of THEMES) {
       expect(themes[name].css, `${name}.css has unresolved {…} DTCG reference`).not.toMatch(/\{[a-z]/)
@@ -842,5 +1010,134 @@ describe('dist/themes/', () => {
         expect(themes[name].mjs, `${name}.mjs missing ${bp}`).toContain(bp)
       }
     }
+  })
+
+  it('package exports map the themes/*.css files downstream apps import', async () => {
+    // Downstream apps import '@kong/design-tokens/themes/classic-day.css'. The wildcard export is
+    // what makes that specifier resolve at all, so removing or narrowing it breaks them even
+    // though dist/themes/classic-day.css still exists.
+    const pkg = JSON.parse(await readFile(join(__dirname, 'package.json'), 'utf-8'))
+    expect(pkg.exports['./themes/*.css'], 'package.json is missing the ./themes/*.css export').toBe('./dist/themes/*.css')
+    expect(pkg.files, 'dist must stay published').toContain('dist')
+    for (const { name } of THEMES) {
+      const target = join(__dirname, pkg.exports['./themes/*.css'].replace('*', name))
+      expect(existsSync(target), `themes/${name}.css export does not resolve to a file`).toBe(true)
+    }
+  })
+})
+
+// ---------------------------------------------------------------------------
+// Cascade layer contract (negative cases)
+// ---------------------------------------------------------------------------
+// The audit above only proves today's output is correct. These fixtures prove it would catch the
+// regressions that matter to downstream apps, so the guard cannot silently degrade into a no-op.
+
+describe('theme cascade layer contract rejects regressions', () => {
+  const valid = [
+    '/**',
+    ' * header',
+    ' */',
+    `@layer ${THEME_CASCADE_LAYER} {`,
+    '  [data-kui-theme="classic-day"] {',
+    '    --kui-color-background: #FFF;',
+    '    --kui-space-40: 16px;',
+    '  }',
+    '}',
+    '',
+  ].join('\n')
+
+  it('accepts the current build shape', () => {
+    expect(auditThemeLayerContract(valid, 'classic-day')).toEqual([])
+  })
+
+  it('rejects a file with no @layer wrapper, so every declaration ranks unlayered', () => {
+    const css = [
+      '[data-kui-theme="classic-day"] {',
+      '  --kui-color-background: #FFF;',
+      '}',
+      '',
+    ].join('\n')
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/missing a single top-level "@layer kui\.theme"/)
+  })
+
+  it('rejects a renamed layer', () => {
+    const violations = auditThemeLayerContract(valid.replace('@layer kui.theme', '@layer kui.themes'), 'classic-day')
+    expect(violations.join('\n')).toMatch(/missing a single top-level "@layer kui\.theme"/)
+  })
+
+  it('rejects declarations emitted outside the layer', () => {
+    const css = valid + ':root {\n  --kui-color-background: #000;\n}\n'
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/unlayered top-level block/)
+  })
+
+  it('rejects declarations directly inside the layer, outside the selector rule', () => {
+    const css = valid.replace(
+      '  [data-kui-theme="classic-day"] {',
+      '  --kui-color-text: #000;\n  [data-kui-theme="classic-day"] {',
+    )
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/text directly inside @layer/)
+  })
+
+  it('rejects a selector naming a different theme', () => {
+    const violations = auditThemeLayerContract(valid, 'classic-night')
+    expect(violations.join('\n')).toMatch(/expected selector \[data-kui-theme="classic-night"\]/)
+  })
+
+  it('rejects a :root selector, which would apply without the data attribute', () => {
+    const css = valid.replace('[data-kui-theme="classic-day"]', ':root')
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/expected selector/)
+  })
+
+  it('rejects !important, which would beat host app overrides', () => {
+    const css = valid.replace('--kui-space-40: 16px;', '--kui-space-40: 16px !important;')
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/!important/)
+  })
+
+  it('rejects a nested rule inside the theme selector', () => {
+    const css = valid.replace(
+      '    --kui-space-40: 16px;',
+      '    --kui-space-40: 16px;\n    .kui-card { color: red; }',
+    )
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/nested block inside the theme rule/)
+  })
+
+  it('rejects a non --kui-* declaration', () => {
+    const css = valid.replace('    --kui-space-40: 16px;', '    --kui-space-40: 16px;\n    color: red;')
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/not a --kui-\* custom property/)
+  })
+
+  it('accepts a value containing a quoted semicolon (data-URI icons)', () => {
+    const css = valid.replace(
+      '    --kui-space-40: 16px;',
+      '    --kui-space-40: 16px;\n    --kui-icon-url: url("data:image/svg+xml;charset=utf-8;a=b");',
+    )
+    expect(auditThemeLayerContract(css, 'classic-day')).toEqual([])
+  })
+
+  it('accepts quoted braces and semicolons inside a value, not as structure', () => {
+    const css = valid.replace(
+      '    --kui-space-40: 16px;',
+      '    --kui-space-40: 16px;\n    --kui-icon-url: url("data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 16 16\'>{;}</svg>");',
+    )
+    expect(auditThemeLayerContract(css, 'classic-day')).toEqual([])
+  })
+
+  it('rejects a stray closing brace with a violation, not a crash', () => {
+    const css = `${valid}}\n`
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/text outside any block/)
+  })
+
+  it('rejects a duplicate @layer kui.theme block with a clear message', () => {
+    const css = valid + valid.slice(valid.indexOf('@layer'))
+    const violations = auditThemeLayerContract(css, 'classic-day')
+    expect(violations.join('\n')).toMatch(/duplicate "@layer kui\.theme" block/)
   })
 })
