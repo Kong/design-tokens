@@ -1020,7 +1020,10 @@ describe('dist/themes/', () => {
     expect(pkg.exports['./themes/*.css'], 'package.json is missing the ./themes/*.css export').toBe('./dist/themes/*.css')
     expect(pkg.files, 'dist must stay published').toContain('dist')
     for (const { name } of THEMES) {
-      const target = join(__dirname, pkg.exports['./themes/*.css'].replace('*', name))
+      // The toBe pin above fixes the export template, so the resolved target can be built
+      // directly. No '*' substitution: string replace would only touch the first '*' and treat
+      // '$' sequences in the theme name as replacement patterns.
+      const target = join(__dirname, 'dist', 'themes', `${name}.css`)
       expect(existsSync(target), `themes/${name}.css export does not resolve to a file`).toBe(true)
     }
   })
