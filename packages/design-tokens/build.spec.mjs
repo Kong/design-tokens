@@ -29,8 +29,8 @@ async function distFile(relativePath) {
 const THEME_CASCADE_LAYER = 'kui.theme'
 
 /**
- * Split on semicolons outside quoted strings, so a value like `url("data:...;...")`
- * stays in one piece.
+ * Split on semicolons outside quoted strings and url() parens, so values like
+ * `url("data:...;...")` and unquoted `url(data:...;...)` stay in one piece.
  * @param {string} text - Text to split.
  * @returns {string[]} Segments between unquoted semicolons, last one included.
  */
@@ -38,6 +38,7 @@ function splitUnquoted(text) {
   const segments = []
   let current = ''
   let quote = ''
+  let depth = 0
   for (const char of text) {
     if (quote) {
       current += char
@@ -45,7 +46,15 @@ function splitUnquoted(text) {
     } else if (char === '"' || char === '\'') {
       quote = char
       current += char
-    } else if (char === ';') {
+    } else if (char === '(') {
+      // CSS also allows unquoted url() tokens (url(data:...;...)), so semicolons inside
+      // parens are value data, not declaration separators.
+      depth += 1
+      current += char
+    } else if (char === ')') {
+      if (depth > 0) depth -= 1
+      current += char
+    } else if (char === ';' && depth === 0) {
       segments.push(current)
       current = ''
     } else {
@@ -1120,6 +1129,14 @@ describe('theme cascade layer contract rejects regressions', () => {
     const css = valid.replace(
       '    --kui-space-40: 16px;',
       '    --kui-space-40: 16px;\n    --kui-icon-url: url("data:image/svg+xml;charset=utf-8;a=b");',
+    )
+    expect(auditThemeLayerContract(css, 'classic-day')).toEqual([])
+  })
+
+  it('accepts an unquoted url() value containing a semicolon', () => {
+    const css = valid.replace(
+      '    --kui-space-40: 16px;',
+      '    --kui-space-40: 16px;\n    --kui-icon-close: url(data:image/svg+xml;base64,PHN2Zy8+);',
     )
     expect(auditThemeLayerContract(css, 'classic-day')).toEqual([])
   })
