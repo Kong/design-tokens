@@ -852,7 +852,7 @@
     --kui-table-header-shadow-scrolled: 0px 4px 20px 0px color-mix(in srgb, #131612 5%, transparent);
     --kui-table-padding: 12px 16px;
     --kui-table-row-color-background-expanded: #F7F8F5;
-    --kui-table-row-color-background-hover: #EEF0EB;
+    --kui-table-row-color-background-hover: #F7F8F5;
     --kui-table-row-color-border: #DFE2DB;
     --kui-table-row-height: 48px;
     --kui-table-sticky-color-background: #FFFFFF;

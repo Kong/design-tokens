@@ -3558,7 +3558,7 @@
   },
   "kui-table-row-color-background-hover": {
     "$description": "Table row background color on hover.",
-    "$value": "{color.alias.gray.10}"
+    "$value": "{color.alias.gray.05}"
   },
   "kui-table-row-color-border": {
     "$description": "Table row divider (bottom border) color.",
