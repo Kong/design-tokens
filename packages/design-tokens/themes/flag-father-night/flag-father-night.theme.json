@@ -1,7 +1,7 @@
 {
   "kui-alert-border-radius": {
     "$description": "Alert border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-alert-color-background-danger": {
     "$description": "Danger alert background color.",
@@ -65,7 +65,7 @@
   },
   "kui-alert-font-family": {
     "$description": "Alert font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-alert-font-size": {
     "$description": "Alert font size.",
@@ -169,7 +169,7 @@
   },
   "kui-badge-font-family": {
     "$description": "Badge font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-badge-font-size": {
     "$description": "Badge font size.",
@@ -201,7 +201,7 @@
   },
   "kui-badge-shadow-focus": {
     "$description": "Badge focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-border-radius-0": {
     "$value": "0px"
@@ -279,7 +279,7 @@
   },
   "kui-breadcrumbs-font-family": {
     "$description": "Breadcrumbs font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-breadcrumbs-font-size": {
     "$description": "Breadcrumbs item font size.",
@@ -295,19 +295,19 @@
   },
   "kui-breadcrumbs-shadow-focus": {
     "$description": "Breadcrumbs link focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-button-border-radius-large": {
     "$description": "Large button border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-button-border-radius-medium": {
     "$description": "Medium button border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-button-border-radius-small": {
     "$description": "Small button border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-button-border-width-large": {
     "$description": "Large button border width.",
@@ -579,7 +579,7 @@
   },
   "kui-button-shadow-focus": {
     "$description": "Button focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-card-actions-gap": {
     "$description": "Gap between card action items.",
@@ -591,7 +591,7 @@
   },
   "kui-card-body-font-family": {
     "$description": "Card body font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-card-body-font-size": {
     "$description": "Card body font size.",
@@ -611,7 +611,7 @@
   },
   "kui-card-border-radius": {
     "$description": "Card border radius.",
-    "$value": "12px"
+    "$value": "8px"
   },
   "kui-card-border-width": {
     "$description": "Card border width.",
@@ -699,7 +699,7 @@
   },
   "kui-checkbox-shadow-focus": {
     "$description": "Checkbox focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-code-block-actions-border-width": {
     "$description": "Code block actions toolbar bottom border width.",
@@ -715,7 +715,7 @@
   },
   "kui-code-block-border-radius": {
     "$description": "Code block border radius.",
-    "$value": "12px"
+    "$value": "8px"
   },
   "kui-code-block-color-background": {
     "$description": "Code block background color.",
@@ -731,7 +731,7 @@
   },
   "kui-collapse-font-family": {
     "$description": "Collapse font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-collapse-title-color-text": {
     "$description": "Collapse title text color.",
@@ -779,7 +779,7 @@
   },
   "kui-collapse-trigger-shadow-focus": {
     "$description": "Collapse trigger button focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-color-background": {
     "$description": "Default background color for containers.",
@@ -895,7 +895,7 @@
   },
   "kui-color-background-overlay": {
     "$description": "Overlay background color.",
-    "$value": "rgba(6, 8, 12, 0.65)"
+    "$value": "rgba(8, 9, 8, 0.65)"
   },
   "kui-color-background-primary": {
     "$description": "Background color for primary actions or messages.",
@@ -1301,7 +1301,7 @@
   },
   "kui-copy-font-family-code": {
     "$description": "Copy monospace (code) text font family.",
-    "$value": "'JetBrains Mono', Consolas, monospace"
+    "$value": "'Overpass Mono', Consolas, monospace"
   },
   "kui-copy-font-size": {
     "$description": "Copy text font size.",
@@ -1353,11 +1353,11 @@
   },
   "kui-date-time-picker-shadow-focus": {
     "$description": "Date time picker calendar focus-visible ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-dropdown-border-radius": {
     "$description": "Dropdown popover border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-dropdown-color-border": {
     "$description": "Dropdown popover border color.",
@@ -1413,7 +1413,7 @@
   },
   "kui-dropdown-item-font-family": {
     "$description": "Dropdown item font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-dropdown-item-font-size": {
     "$description": "Dropdown item font size.",
@@ -1437,7 +1437,7 @@
   },
   "kui-dropdown-item-shadow-focus": {
     "$description": "Dropdown item focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-empty-state-color-background": {
     "$description": "Empty state container background color.",
@@ -1445,7 +1445,7 @@
   },
   "kui-empty-state-font-family": {
     "$description": "Empty state font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-empty-state-footer-border-width": {
     "$description": "Empty state footer top border width.",
@@ -1477,7 +1477,7 @@
   },
   "kui-empty-state-icon-border-radius": {
     "$description": "Empty state icon border radius when the icon has a background.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-empty-state-icon-color": {
     "$description": "Empty state icon color.",
@@ -1545,7 +1545,7 @@
   },
   "kui-file-upload-dropzone-border-radius": {
     "$description": "File upload dropzone border radius.",
-    "$value": "12px"
+    "$value": "8px"
   },
   "kui-file-upload-dropzone-border-width": {
     "$description": "File upload dropzone border width.",
@@ -1581,7 +1581,7 @@
   },
   "kui-file-upload-dropzone-shadow-focus": {
     "$description": "File upload dropzone outer focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-filter-group-clear-border-radius": {
     "$description": "Border radius of the focus highlight around the pill clear button.",
@@ -1641,7 +1641,7 @@
   },
   "kui-filter-group-pill-shadow-focus": {
     "$description": "Filter pill focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-filter-group-selector-color-text": {
     "$description": "Filter selector empty (no filters found) message text color.",
@@ -1649,15 +1649,15 @@
   },
   "kui-font-family-code": {
     "$description": "The standard monospace text font family. Typically used for code blocks, inline code, and copyable text.",
-    "$value": "'JetBrains Mono', Consolas, monospace"
+    "$value": "'Overpass Mono', Consolas, monospace"
   },
   "kui-font-family-heading": {
     "$description": "The standard heading text font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-font-family-text": {
     "$description": "The standard text font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-font-size-10": {
     "$value": "10px"
@@ -1751,7 +1751,7 @@
   },
   "kui-input-border-radius": {
     "$description": "Input border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-input-color-background": {
     "$description": "Input background color.",
@@ -1783,7 +1783,7 @@
   },
   "kui-input-font-family": {
     "$description": "Input font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-input-font-size": {
     "$description": "Input font size.",
@@ -1831,7 +1831,7 @@
   },
   "kui-input-shadow-focus": {
     "$description": "Input outer focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-input-switch-border-radius-large": {
     "$description": "Input switch large size border radius.",
@@ -1883,7 +1883,7 @@
   },
   "kui-input-switch-shadow-focus": {
     "$description": "Input switch focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-input-switch-thumb-border-radius": {
     "$description": "Input switch thumb ring border radius.",
@@ -1919,7 +1919,7 @@
   },
   "kui-label-font-family": {
     "$description": "Label font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-label-font-size": {
     "$description": "Label font size.",
@@ -2008,7 +2008,7 @@
   },
   "kui-link-shadow-focus": {
     "$description": "Link focus-visible ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-link-text-decoration": {
     "$description": "Link text decoration (e.g. underline).",
@@ -2128,7 +2128,7 @@
   },
   "kui-modal-border-radius": {
     "$description": "Modal dialog border radius.",
-    "$value": "12px"
+    "$value": "8px"
   },
   "kui-modal-border-width": {
     "$description": "Modal dialog border width.",
@@ -2144,7 +2144,7 @@
   },
   "kui-modal-close-shadow-focus": {
     "$description": "Modal close button focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-modal-color-background": {
     "$description": "Modal dialog background color.",
@@ -2168,7 +2168,7 @@
   },
   "kui-modal-content-font-family": {
     "$description": "Modal content area font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-modal-content-font-size": {
     "$description": "Modal content area font size.",
@@ -2188,7 +2188,7 @@
   },
   "kui-modal-font-family": {
     "$description": "Modal dialog font family (custom content).",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-modal-font-size": {
     "$description": "Modal dialog font size (custom content).",
@@ -2212,11 +2212,11 @@
   },
   "kui-modal-shadow": {
     "$description": "Modal dialog box shadow.",
-    "$value": "0px 8px 32px rgba(6, 8, 12, 0.55)"
+    "$value": "0px 8px 32px rgba(8, 9, 8, 0.55)"
   },
   "kui-modal-title-font-family": {
     "$description": "Modal title font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-modal-title-font-size": {
     "$description": "Modal title font size.",
@@ -2252,7 +2252,7 @@
   },
   "kui-multiselect-group-font-family": {
     "$description": "Multiselect dropdown group title font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-multiselect-group-font-weight": {
     "$description": "Multiselect dropdown group title font weight.",
@@ -2315,7 +2315,7 @@
   },
   "kui-navigation-shadow-focus": {
     "$description": "Navigation link focus-visible box-shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-pagination-border-radius": {
     "$description": "Pagination page button border radius.",
@@ -2351,7 +2351,7 @@
   },
   "kui-pagination-font-family": {
     "$description": "Pagination font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-pagination-font-weight": {
     "$description": "Pagination page button font weight.",
@@ -2363,11 +2363,11 @@
   },
   "kui-pagination-shadow-focus": {
     "$description": "Pagination page button focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-pop-border-radius": {
     "$description": "Popover container border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-pop-border-width": {
     "$description": "Popover container border width.",
@@ -2387,7 +2387,7 @@
   },
   "kui-pop-close-shadow-focus": {
     "$description": "Popover close button focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-pop-color-background": {
     "$description": "Popover container background color (also used for the caret fill).",
@@ -2403,7 +2403,7 @@
   },
   "kui-pop-font-family": {
     "$description": "Popover container font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-pop-font-size": {
     "$description": "Popover content font size.",
@@ -2423,7 +2423,7 @@
   },
   "kui-pop-shadow": {
     "$description": "Popover container box shadow.",
-    "$value": "0px 8px 32px rgba(6, 8, 12, 0.55)"
+    "$value": "0px 8px 32px rgba(8, 9, 8, 0.55)"
   },
   "kui-pop-title-color-text": {
     "$description": "Popover title text color.",
@@ -2463,11 +2463,11 @@
   },
   "kui-radio-shadow-focus": {
     "$description": "Radio focus ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-segmented-control-border-radius": {
     "$description": "Segmented control button border radius (applied to the outer corners of the first and last buttons).",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-segmented-control-border-width": {
     "$description": "Segmented control button border width.",
@@ -2527,7 +2527,7 @@
   },
   "kui-segmented-control-font-family": {
     "$description": "Segmented control font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-segmented-control-font-size": {
     "$description": "Segmented control button font size.",
@@ -2551,7 +2551,7 @@
   },
   "kui-segmented-control-shadow-focus": {
     "$description": "Segmented control button focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-select-item-color-background": {
     "$description": "Select item background color.",
@@ -2599,7 +2599,7 @@
   },
   "kui-shadow": {
     "$description": "Default drop shadow.",
-    "$value": "0px 4px 20px 0px color-mix(in srgb, #F1F4F7 5%, transparent)"
+    "$value": "0px 4px 20px 0px color-mix(in srgb, #EEF0EB 5%, transparent)"
   },
   "kui-shadow-border": {
     "$description": "Default inset border shadow.",
@@ -2631,7 +2631,7 @@
   },
   "kui-shadow-focus": {
     "$description": "Focus ring drop shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-skeleton-border-radius": {
     "$description": "Skeleton placeholder box border radius.",
@@ -2639,7 +2639,7 @@
   },
   "kui-skeleton-card-border-radius": {
     "$description": "Card skeleton wrapper border radius.",
-    "$value": "12px"
+    "$value": "8px"
   },
   "kui-skeleton-card-border-width": {
     "$description": "Card skeleton wrapper border width.",
@@ -2663,7 +2663,7 @@
   },
   "kui-skeleton-progress-border-radius": {
     "$description": "Fullscreen skeleton progress bar (track and fill) border radius.",
-    "$value": "10px"
+    "$value": "6px"
   },
   "kui-skeleton-progress-color-background": {
     "$description": "Fullscreen skeleton progress bar track background color.",
@@ -2707,7 +2707,7 @@
   },
   "kui-slideout-close-shadow-focus": {
     "$description": "Slideout close button focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-slideout-color-background": {
     "$description": "Slideout panel background color.",
@@ -2723,7 +2723,7 @@
   },
   "kui-slideout-font-family": {
     "$description": "Slideout content font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-slideout-font-size": {
     "$description": "Slideout content font size.",
@@ -2743,11 +2743,11 @@
   },
   "kui-slideout-shadow": {
     "$description": "Slideout panel box shadow.",
-    "$value": "0px 8px 32px rgba(6, 8, 12, 0.55)"
+    "$value": "0px 8px 32px rgba(8, 9, 8, 0.55)"
   },
   "kui-slideout-title-font-family": {
     "$description": "Slideout title font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-slideout-title-font-size": {
     "$description": "Slideout title font size.",
@@ -2775,7 +2775,7 @@
   },
   "kui-slider-mark-font-family": {
     "$description": "Slider mark label font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-slider-mark-font-size": {
     "$description": "Slider mark label font size.",
@@ -2803,7 +2803,7 @@
   },
   "kui-slider-thumb-shadow-focus": {
     "$description": "Slider thumb (handle) focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-slider-thumb-size": {
     "$description": "Slider thumb (handle) height and width.",
@@ -3478,7 +3478,7 @@
   },
   "kui-stepper-font-family": {
     "$description": "Stepper step label font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-stepper-font-weight": {
     "$description": "Stepper step number and label font weight.",
@@ -3510,7 +3510,7 @@
   },
   "kui-table-font-family": {
     "$description": "Table font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-table-header-color-border": {
     "$description": "Table header bottom border color.",
@@ -3546,7 +3546,7 @@
   },
   "kui-table-header-shadow-scrolled": {
     "$description": "Table header shadow when the table body is scrolled.",
-    "$value": "0px 4px 20px 0px color-mix(in srgb, #F1F4F7 5%, transparent)"
+    "$value": "0px 4px 20px 0px color-mix(in srgb, #EEF0EB 5%, transparent)"
   },
   "kui-table-padding": {
     "$description": "Table cell inner padding.",
@@ -3626,7 +3626,7 @@
   },
   "kui-tabs-font-family": {
     "$description": "Tabs font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-tabs-font-size": {
     "$description": "Tabs tab link font size (default appearance).",
@@ -3658,11 +3658,11 @@
   },
   "kui-tabs-shadow-focus": {
     "$description": "Tabs tab link focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-toaster-border-radius": {
     "$description": "Toaster border radius.",
-    "$value": "12px"
+    "$value": "8px"
   },
   "kui-toaster-close-border-radius": {
     "$description": "Toaster close button border radius.",
@@ -3674,7 +3674,7 @@
   },
   "kui-toaster-close-shadow-focus": {
     "$description": "Toaster close button focus-visible shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-toaster-color-background": {
     "$description": "Toaster background color.",
@@ -3686,7 +3686,7 @@
   },
   "kui-toaster-font-family": {
     "$description": "Toaster message font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-toaster-font-size": {
     "$description": "Toaster message font size.",
@@ -3734,7 +3734,7 @@
   },
   "kui-toaster-shadow": {
     "$description": "Toaster box shadow.",
-    "$value": "0px 8px 32px rgba(6, 8, 12, 0.45)"
+    "$value": "0px 8px 32px rgba(8, 9, 8, 0.45)"
   },
   "kui-toaster-title-font-size": {
     "$description": "Toaster title font size.",
@@ -3762,7 +3762,7 @@
   },
   "kui-tooltip-font-family": {
     "$description": "Tooltip font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-tooltip-font-size": {
     "$description": "Tooltip font size.",
@@ -3830,7 +3830,7 @@
   },
   "kui-tree-list-font-family": {
     "$description": "Tree list font family.",
-    "$value": "'Funnel Sans', Roboto, Helvetica, sans-serif"
+    "$value": "'Overpass', Roboto, Helvetica, sans-serif"
   },
   "kui-tree-list-font-weight": {
     "$description": "Tree list item font weight.",
@@ -3842,7 +3842,7 @@
   },
   "kui-tree-list-shadow-focus": {
     "$description": "Tree list item focus-visible shadow (focus ring).",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   },
   "kui-truncate-collapse-trigger-color-background": {
     "$description": "Truncate collapse trigger button background color.",
@@ -3866,6 +3866,6 @@
   },
   "kui-truncate-shadow-focus": {
     "$description": "Truncate expand and collapse trigger button focus-visible ring shadow.",
-    "$value": "0px 0px 0px 3px rgba(204, 255, 0, 0.35)"
+    "$value": "0px 0px 0px 2px #CCFF00"
   }
 }

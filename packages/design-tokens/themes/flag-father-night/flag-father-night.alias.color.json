@@ -146,48 +146,48 @@
       },
       "gray": {
         "05": {
-          "$description": "Alias for #F9FAFC.",
-          "$value": "#F9FAFC"
+          "$description": "Alias for #F7F8F5.",
+          "$value": "#F7F8F5"
         },
         "10": {
-          "$description": "Alias for #F1F4F7.",
-          "$value": "#F1F4F7"
+          "$description": "Alias for #EEF0EB.",
+          "$value": "#EEF0EB"
         },
         "20": {
-          "$description": "Alias for #E3E8EE.",
-          "$value": "#E3E8EE"
+          "$description": "Alias for #DFE2DB.",
+          "$value": "#DFE2DB"
         },
         "30": {
-          "$description": "Alias for #CFD6DE.",
-          "$value": "#CFD6DE"
+          "$description": "Alias for #C7CBC3.",
+          "$value": "#C7CBC3"
         },
         "40": {
-          "$description": "Alias for #9CA7B4.",
-          "$value": "#9CA7B4"
+          "$description": "Alias for #979D94.",
+          "$value": "#979D94"
         },
         "50": {
-          "$description": "Alias for #67737F.",
-          "$value": "#67737F"
+          "$description": "Alias for #6A7068.",
+          "$value": "#6A7068"
         },
         "60": {
-          "$description": "Alias for #4A5460.",
-          "$value": "#4A5460"
+          "$description": "Alias for #4C524B.",
+          "$value": "#4C524B"
         },
         "70": {
-          "$description": "Alias for #3A424D.",
-          "$value": "#3A424D"
+          "$description": "Alias for #30352F.",
+          "$value": "#30352F"
         },
         "80": {
-          "$description": "Alias for #1E242D.",
-          "$value": "#1E242D"
+          "$description": "Alias for #1B1E1B.",
+          "$value": "#1B1E1B"
         },
         "90": {
-          "$description": "Alias for #0F131A.",
-          "$value": "#0F131A"
+          "$description": "Alias for #111311.",
+          "$value": "#111311"
         },
         "100": {
-          "$description": "Alias for #06080C.",
-          "$value": "#06080C"
+          "$description": "Alias for #080908.",
+          "$value": "#080908"
         }
       },
       "green": {
