@@ -1,7 +1,7 @@
 import { computed, ref } from 'vue'
 import * as rawTokens from '@tokens/js'
 import { KUI_THEMEABLE_TOKENS } from '@tokens/themeable-tokens'
-import { classicDay, classicNight, electricLimeDay, electricLimeNight, electricLimeDayHighContrast, electricLimeNightHighContrast, monoLimeDay, monoLimeNight, monoLimeDayHighContrast, monoLimeNightHighContrast } from '@themes'
+import { classicDay, classicNight, electricLimeDay, electricLimeNight, electricLimeDayHighContrast, electricLimeNightHighContrast, monoLimeDay, monoLimeNight, monoLimeDayHighContrast, monoLimeNightHighContrast, flagFatherDay, flagFatherNight } from '@themes'
 
 /**
  * Token category string. Known values: color, space, font, border, shadow,
@@ -179,6 +179,8 @@ export const THEMES: ThemeOption[] = [
   { id: 'mono-lime-day-high-contrast', label: 'Mono Lime Day High Contrast', tokens: monoLimeDayHighContrast },
   { id: 'mono-lime-night', label: 'Mono Lime Night', tokens: monoLimeNight },
   { id: 'mono-lime-night-high-contrast', label: 'Mono Lime Night High Contrast', tokens: monoLimeNightHighContrast },
+  { id: 'flag-father-day', label: 'Flag Father Day', tokens: flagFatherDay },
+  { id: 'flag-father-night', label: 'Flag Father Night', tokens: flagFatherNight },
 ]
 
 /** The default theme id, used when no theme is selected or an invalid id is restored. */

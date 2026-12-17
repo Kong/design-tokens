@@ -67,6 +67,8 @@ describe('TokenBrowser', () => {
       'mono-lime-day-high-contrast',
       'mono-lime-night',
       'mono-lime-night-high-contrast',
+      'flag-father-day',
+      'flag-father-night',
     ])
   })
 
